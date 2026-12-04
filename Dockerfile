@@ -31,11 +31,12 @@ ENV SENTRY_RELEASE=${SENTRY_RELEASE}
 # curl:     CVE-2026-92392 (HTTP/2 upload Use-After-Free)
 # libxslt:  CVE-2026-125350, CVE-2026-87636, CVE-2026-9947 (XML use-after-free /
 #           type confusion)
+# busybox:  CVE-2026-140044
 #
 # Trivy's vuln DB knows of fixed releases newer than what `apk upgrade`
 # currently pulls from the Alpine repo. If a CVE persists after the upgrade,
 # it will surface in the docker-scan check and be addressed here.
-RUN apk add --no-cache --upgrade tiff expat pcre2 libx11 brotli-libs curl libxslt
+RUN apk add --no-cache --upgrade tiff expat pcre2 libx11 brotli-libs curl libxslt busybox
 
 
 RUN mkdir -p \
