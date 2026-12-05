@@ -55,7 +55,7 @@ if (rootElement) {
   root.render(
     <React.StrictMode>
       <Sentry.ErrorBoundary
-        fallback={(error, resetErrorBoundary) => (
+        fallback={() => (
           <div className="min-h-screen text-white bg-midnight-950 relative overflow-hidden">
             {/* Background stars and orbs - same as hero section */}
             <div className="absolute inset-0 stars">
@@ -88,7 +88,8 @@ if (rootElement) {
                   Ne pare rău, a apărut o eroare neașteptată. Echipa noastră tehnică a fost notificată.
                 </p>
                 <button
-                  onClick={resetErrorBoundary}
+                  type="button"
+                  onClick={() => window.location.reload()}
                   className="inline-flex items-center justify-center gap-3 px-8 py-4 font-semibold text-white rounded-full bg-linear-to-r luxury-button group from-cosmic-600 via-cosmic-500 to-cosmic-600 hover:from-cosmic-500 hover:to-cosmic-500 shadow-luxury-purple"
                 >
                   <span>Reîncarcă pagina</span>
