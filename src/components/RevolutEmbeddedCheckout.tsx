@@ -155,15 +155,22 @@ const RevolutEmbeddedCheckout: React.FC<RevolutEmbeddedCheckoutProps> = ({
 
   return (
     <div
-      ref={containerRef}
       className={cn(
         "relative min-h-[300px] rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm",
         className
       )}
       style={{ margin: "1rem 0" }}
     >
+      {/*
+       * Revolut's embed script clears `target.innerHTML` when it mounts, so
+       * this element must stay empty from React's point of view. Rendering
+       * the loading indicator inside it made React remove a node the SDK had
+       * already deleted (NotFoundError: removeChild).
+       */}
+      <div ref={containerRef} className="min-h-[300px]" />
+
       {isLoading && !checkoutError && (
-        <div className="absolute inset-0 flex flex-col items-center justify-center rounded-2xl bg-white/5 backdrop-blur-sm">
+        <div className="absolute inset-0 flex flex-col items-center justify-center rounded-2xl bg-white/5 backdrop-blur-sm pointer-events-none">
           <div className="flex items-center gap-2 animate-pulse">
             <Loader2 className="w-5 h-5 text-cosmic-500" />
             <span className="text-cosmic-300/80 text-sm font-medium">Se initializează plata...</span>
