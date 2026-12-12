@@ -107,6 +107,43 @@ layer(base);
   --tracking-luxury: 0.15em;
   --tracking-elegant: 0.05em;
 
+  /* ── Celestial Luxury (v2) tokens ── */
+  --color-abyss: #070614;
+  --color-ink: #0d0d26;
+  --color-velvet: #141238;
+  --color-starlight-300: #9be7ff;
+  --color-starlight-400: #6dd8f7;
+  --color-starlight-500: #38bdf8;
+  --color-champagne-200: #f7ecd0;
+  --color-champagne-300: #f0dfa8;
+  --color-champagne-400: #e6cd8a;
+  --color-champagne-500: #d4af37;
+  --color-champagne-600: #b8952e;
+  --color-champagne-700: #96761f;
+  --animate-drift: drift 26s linear infinite;
+  --animate-pulse-starlight: pulseStarlight 4s ease-in-out infinite;
+
+  @keyframes drift {
+    0% {
+      transform: translate3d(0, 0, 0);
+    }
+    50% {
+      transform: translate3d(-14px, 10px, 0);
+    }
+    100% {
+      transform: translate3d(0, 0, 0);
+    }
+  }
+  @keyframes pulseStarlight {
+    0%,
+    100% {
+      opacity: 0.55;
+    }
+    50% {
+      opacity: 1;
+    }
+  }
+
   @keyframes float {
     0%,
     100% {
@@ -1158,4 +1195,132 @@ layer(base);
 
 .animate-scroll-arrow {
   animation: scroll-arrow 1.8s ease-in-out infinite;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   CELESTIAL LUXURY (v2) — base refinements & shared primitives
+   Additive layer: deep abyss canvas, champagne accents,
+   glass surfaces, accessible focus states.
+   ═══════════════════════════════════════════════════════════════ */
+@layer base {
+  body {
+    background-color: var(--color-abyss);
+  }
+
+  ::selection {
+    background: rgba(212, 175, 55, 0.35);
+    color: #ffffff;
+  }
+
+  :focus-visible {
+    outline: 2px solid rgba(212, 175, 55, 0.7);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  * {
+    scrollbar-color: rgba(212, 175, 55, 0.35) transparent;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background: rgba(212, 175, 55, 0.35);
+  }
+}
+
+/* Small-caps section label, used above headings */
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: var(--tracking-luxury);
+  text-transform: uppercase;
+  color: var(--color-champagne-400);
+}
+
+.section-label::before {
+  content: "";
+  width: 2rem;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--color-champagne-500)
+  );
+}
+
+/* Deep-ink surface card with champagne hairline; quiet luxury hover */
+.celestial-card {
+  position: relative;
+  background: linear-gradient(
+    160deg,
+    rgba(20, 18, 56, 0.85) 0%,
+    rgba(13, 13, 38, 0.92) 100%
+  );
+  border: 1px solid rgba(212, 175, 55, 0.14);
+  border-radius: 20px;
+  box-shadow:
+    0 12px 40px rgba(3, 2, 12, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  transition:
+    transform 0.5s var(--ease-luxury),
+    border-color 0.5s var(--ease-luxury),
+    box-shadow 0.5s var(--ease-luxury);
+}
+
+.celestial-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(212, 175, 55, 0.38);
+  box-shadow:
+    0 20px 56px rgba(3, 2, 12, 0.65),
+    0 0 32px rgba(212, 175, 55, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.07);
+}
+
+/* Form field on the abyss canvas */
+.celestial-input {
+  width: 100%;
+  background: rgba(7, 6, 20, 0.75);
+  border: 1px solid rgba(212, 175, 55, 0.16);
+  border-radius: 12px;
+  color: #ece9ff;
+  transition:
+    border-color 0.3s var(--ease-luxury),
+    box-shadow 0.3s var(--ease-luxury);
+}
+
+.celestial-input::placeholder {
+  color: rgba(236, 233, 255, 0.38);
+}
+
+.celestial-input:focus {
+  border-color: rgba(212, 175, 55, 0.55);
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.12);
+  outline: none;
+}
+
+/* Champagne headline gradient */
+.champagne-gradient-text {
+  background: linear-gradient(
+    120deg,
+    var(--color-champagne-200) 0%,
+    var(--color-champagne-500) 45%,
+    var(--color-champagne-300) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Horizontal hairline that fades at both ends */
+.hairline-fade {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(212, 175, 55, 0.45),
+    transparent
+  );
 }
