@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import Navbar from "@/components/navbar/Navbar";
+import Footer from "@/components/Footer";
 
 import { useLoading } from "@/hooks/useLoading";
 import { CONSTELLATION_EVENTS } from "@/data/events";
@@ -663,15 +664,7 @@ function App() {
           </div>
         </section>
 
-        {/* ═══════ FOOTER ═══════ */}
-        <footer className="px-6 py-8 border-t border-white/5">
-          <div className="max-w-6xl mx-auto text-sm text-center text-cosmic-400">
-            <p>
-              &copy; {new Date().getFullYear()} AstroLumina.
-              Toate drepturile rezervate.
-            </p>
-          </div>
-        </footer>
+        <Footer />
 
       </main>
     </div>

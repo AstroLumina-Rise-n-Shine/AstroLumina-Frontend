@@ -9,7 +9,7 @@ const Card = React.forwardRef<HTMLDivElement, CardProps>(({ className, ...props 
   <div
     ref={ref}
     className={cn(
-      "relative rounded-2xl border border-white/10 bg-white/5 shadow-soft-lg transition-all duration-500",
+      "celestial-card",
       className
     )}
     {...props}
@@ -49,7 +49,7 @@ interface CardDescriptionProps extends React.HTMLAttributes<HTMLParagraphElement
 const CardDescription = React.forwardRef<HTMLParagraphElement, CardDescriptionProps>(({ className, ...props }, ref) => (
   <p
     ref={ref}
-    className={cn("text-sm text-cosmic-300/70", className)}
+    className={cn("text-sm text-[#dfd9ff]/70", className)}
     {...props}
   />
 ))
