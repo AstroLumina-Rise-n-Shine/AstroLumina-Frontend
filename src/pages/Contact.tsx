@@ -113,7 +113,7 @@ const Contact = () => {
   };
 
   return (
-    <div className="min-h-screen text-white bg-midnight-950">
+    <div className="min-h-screen text-white bg-[#070614]">
       <Navbar isScrolled={isScrolled} />
 
       <div className="relative pb-20 pt-28">
@@ -122,16 +122,16 @@ const Contact = () => {
 
         <div className="relative z-10 max-w-6xl px-6 mx-auto">
           <div className="mb-20 text-center">
-            <h1 className="mb-5 text-4xl font-bold text-transparent bg-clip-text bg-linear-to-r from-white font-display md:text-5xl via-cosmic-100 to-cosmic-200">
+            <h1 className="mb-5 text-4xl font-bold text-transparent bg-clip-text bg-linear-to-r from-white font-display md:text-5xl via-champagne-300 to-champagne-500">
               Contact
             </h1>
-            <p className="max-w-2xl mx-auto text-lg text-cosmic-300/70">
+            <p className="max-w-2xl mx-auto text-lg text-[#dfd9ff]/70">
               Ai întrebări sau dorești o consultație? Trimite-mi un mesaj.
             </p>
           </div>
 
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
-            <div className="p-10 glass-luxury-hover">
+            <div className="p-10 celestial-card">
               <h2 className="mb-8 text-2xl font-semibold text-white font-display">
                 Trimite un mesaj
               </h2>
@@ -139,7 +139,7 @@ const Contact = () => {
                 <div>
                   <label
                     htmlFor="name"
-                    className="block mb-3 text-sm font-medium text-cosmic-300"
+                    className="block mb-3 text-sm font-medium text-[#dfd9ff]"
                   >
                     Nume complet
                   </label>
@@ -151,7 +151,7 @@ const Contact = () => {
                     disabled={status === "sending"}
                     minLength={2}
                     maxLength={100}
-                    className="w-full p-4 text-white transition-all duration-300 border rounded-xl bg-white/5 border-white/10 placeholder-cosmic-400/50 focus:outline-hidden focus:border-cosmic-500 focus:ring-1 focus:ring-cosmic-500/30 focus:bg-white/10"
+                    className="w-full p-4 text-white transition-all duration-300 border rounded-xl bg-white/5 border-white/10 placeholder-[#dfd9ff]/40 focus:outline-hidden focus:border-champagne-500 focus:ring-1 focus:ring-champagne-500/30 focus:bg-white/10"
                     placeholder="Numele tău"
                     required
                   />
@@ -159,7 +159,7 @@ const Contact = () => {
                 <div>
                   <label
                     htmlFor="email"
-                    className="block mb-3 text-sm font-medium text-cosmic-300"
+                    className="block mb-3 text-sm font-medium text-[#dfd9ff]"
                   >
                     Email
                   </label>
@@ -170,7 +170,7 @@ const Contact = () => {
                     onChange={(e) => setEmail(e.target.value)}
                     disabled={status === "sending"}
                     maxLength={254}
-                    className="w-full p-4 text-white transition-all duration-300 border rounded-xl bg-white/5 border-white/10 placeholder-cosmic-400/50 focus:outline-hidden focus:border-cosmic-500 focus:ring-1 focus:ring-cosmic-500/30 focus:bg-white/10"
+                    className="w-full p-4 text-white transition-all duration-300 border rounded-xl bg-white/5 border-white/10 placeholder-[#dfd9ff]/40 focus:outline-hidden focus:border-champagne-500 focus:ring-1 focus:ring-champagne-500/30 focus:bg-white/10"
                     placeholder="email@exemplu.ro"
                     required
                   />
@@ -178,7 +178,7 @@ const Contact = () => {
                 <div>
                   <label
                     htmlFor="subject"
-                    className="block mb-3 text-sm font-medium text-cosmic-300"
+                    className="block mb-3 text-sm font-medium text-[#dfd9ff]"
                   >
                     Subiect
                   </label>
@@ -190,7 +190,7 @@ const Contact = () => {
                     disabled={status === "sending"}
                     minLength={3}
                     maxLength={150}
-                    className="w-full p-4 text-white transition-all duration-300 border rounded-xl bg-white/5 border-white/10 placeholder-cosmic-400/50 focus:outline-hidden focus:border-cosmic-500 focus:ring-1 focus:ring-cosmic-500/30 focus:bg-white/10"
+                    className="w-full p-4 text-white transition-all duration-300 border rounded-xl bg-white/5 border-white/10 placeholder-[#dfd9ff]/40 focus:outline-hidden focus:border-champagne-500 focus:ring-1 focus:ring-champagne-500/30 focus:bg-white/10"
                     placeholder="Despre ce dorești să discutăm?"
                     required
                   />
@@ -198,7 +198,7 @@ const Contact = () => {
                 <div>
                   <label
                     htmlFor="message"
-                    className="block mb-3 text-sm font-medium text-cosmic-300"
+                    className="block mb-3 text-sm font-medium text-[#dfd9ff]"
                   >
                     Mesaj
                   </label>
@@ -210,7 +210,7 @@ const Contact = () => {
                     disabled={status === "sending"}
                     minLength={10}
                     maxLength={5000}
-                    className="w-full p-4 text-white transition-all duration-300 border resize-none rounded-xl bg-white/5 border-white/10 placeholder-cosmic-400/50 focus:outline-hidden focus:border-cosmic-500 focus:ring-1 focus:ring-cosmic-500/30 focus:bg-white/10"
+                    className="w-full p-4 text-white transition-all duration-300 border resize-none rounded-xl bg-white/5 border-white/10 placeholder-[#dfd9ff]/40 focus:outline-hidden focus:border-champagne-500 focus:ring-1 focus:ring-champagne-500/30 focus:bg-white/10"
                     placeholder="Scrie mesajul tău aici..."
                     required
                   ></textarea>
@@ -235,7 +235,7 @@ const Contact = () => {
                 <button
                   type="submit"
                   disabled={status === "sending"}
-                  className="flex items-center justify-center w-full gap-3 px-8 py-4 font-semibold text-white rounded-full bg-linear-to-r luxury-button from-cosmic-600 via-cosmic-500 to-cosmic-600 hover:from-cosmic-500 hover:to-cosmic-500 shadow-luxury-purple disabled:opacity-60 disabled:cursor-not-allowed"
+                  className="flex items-center justify-center w-full gap-3 px-8 py-4 font-semibold text-white rounded-full bg-linear-to-r from-champagne-600 via-champagne-500 to-champagne-600 hover:from-champagne-500 hover:to-champagne-500 shadow-glow-gold text-[#070614] disabled:opacity-60 disabled:cursor-not-allowed"
                 >
                   <Send className="w-5 h-5" />
                   <span>
@@ -245,7 +245,7 @@ const Contact = () => {
               </form>
             </div>
 
-            <div className="p-10 glass-luxury-hover">
+            <div className="p-10 celestial-card">
               <h2 className="mb-8 text-2xl font-semibold text-white font-display">
                 Întrebări frecvente
               </h2>
@@ -256,7 +256,7 @@ const Contact = () => {
                     className="border-b border-white/5 last:border-0"
                   >
                     <button
-                      className="flex items-center justify-between w-full py-5 text-left transition-colors cursor-pointer text-cosmic-200 hover:text-white group"
+                      className="flex items-center justify-between w-full py-5 text-left transition-colors cursor-pointer text-[#dfd9ff] hover:text-white group"
                       onClick={() =>
                         setOpenFaq(openFaq === index ? null : index)
                       }
@@ -265,13 +265,13 @@ const Contact = () => {
                         {item.question}
                       </span>
                       {openFaq === index ? (
-                        <ChevronUp className="shrink-0 w-5 h-5 transition-transform duration-300 text-gold-400" />
+                        <ChevronUp className="shrink-0 w-5 h-5 transition-transform duration-300 text-champagne-400" />
                       ) : (
-                        <ChevronDown className="shrink-0 w-5 h-5 transition-colors duration-300 text-cosmic-400 group-hover:text-gold-400" />
+                        <ChevronDown className="shrink-0 w-5 h-5 transition-colors duration-300 text-champagne-400 group-hover:text-champagne-400" />
                       )}
                     </button>
                     {openFaq === index && (
-                      <div className="pb-6 text-base leading-relaxed text-cosmic-300/80 animate-fade-in-down">
+                      <div className="pb-6 text-base leading-relaxed text-[#dfd9ff]/80 animate-fade-in-down">
                         {item.answer}
                       </div>
                     )}

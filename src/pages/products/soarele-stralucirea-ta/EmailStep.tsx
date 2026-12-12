@@ -47,12 +47,12 @@ const EmailStep: React.FC<EmailStepProps> = ({ sunSign, onBack }) => {
         <h2 className="mb-4 text-2xl font-bold text-white">
           Produsul ajunge la tine în câteva minute!
         </h2>
-        <p className="mb-8 text-cosmic-300">
+        <p className="mb-8 text-[#dfd9ff]/70">
           Verifică-ți inbox-ul (și spam-ul) - acolo vei găsi informațiile.
         </p>
         <button
           onClick={() => navigate("/produse")}
-          className="px-6 py-3 transition-colors border cursor-pointer rounded-xl bg-white/5 text-cosmic-200 hover:bg-white/10 border-white/10"
+          className="px-6 py-3 transition-colors border cursor-pointer rounded-xl bg-[#0d0d26]/50 text-[#dfd9ff] hover:bg-white/10 border-champagne-500/15"
         >
           Înapoi la produse
         </button>
@@ -62,21 +62,21 @@ const EmailStep: React.FC<EmailStepProps> = ({ sunSign, onBack }) => {
 
   return (
     <div className="space-y-6">
-      <div className="p-6 border bg-linear-to-r rounded-xl from-cosmic-900/30 to-gold-900/20 border-white/10">
-        <p className="mb-2 text-center text-cosmic-300">Zodia Soarelui tău</p>
-        <h3 className="text-3xl font-bold text-center text-transparent bg-clip-text bg-linear-to-r from-cosmic-300 to-gold-400">
+      <div className="p-6 border bg-linear-to-r rounded-xl from-velvet to-ink border-champagne-500/15">
+        <p className="mb-2 text-center text-[#dfd9ff]/70">Zodia Soarelui tău</p>
+        <h3 className="text-3xl font-bold text-center text-transparent bg-clip-text bg-linear-to-r from-champagne-300 to-champagne-500">
           {sunSign}
         </h3>
       </div>
 
       <div>
-        <label className="block mb-2 text-sm text-cosmic-300" htmlFor="email">
+        <label className="block mb-2 text-sm text-[#dfd9ff]/70" htmlFor="email">
           Email pentru trimitere informații
         </label>
         <input
           type="email"
           id="email"
-          className="w-full p-3 border rounded-xl bg-white/5 border-white/15 text-cosmic-100 placeholder-cosmic-500 focus:outline-hidden focus:border-cosmic-500 focus:ring-1 focus:ring-cosmic-500"
+          className="w-full p-3 border rounded-xl bg-[#0d0d26]/50 border-champagne-500/20 text-[#dfd9ff] placeholder-champagne-500 focus:outline-hidden focus:border-champagne-500 focus:ring-1 focus:ring-champagne-500"
           placeholder="email@exemplu.ro"
           value={customerEmail}
           onChange={(e) => setCustomerEmail(e.target.value)}
@@ -94,7 +94,7 @@ const EmailStep: React.FC<EmailStepProps> = ({ sunSign, onBack }) => {
         type="button"
         onClick={handleSend}
         disabled={isSendingEmail}
-        className="flex items-center justify-center w-full px-6 py-3 font-semibold text-white transition-all duration-300 cursor-pointer bg-linear-to-r rounded-xl from-cosmic-600 to-cosmic-500 hover:from-cosmic-500 hover:to-cosmic-400 shadow-glow-purple disabled:opacity-50 disabled:cursor-not-allowed"
+        className="flex items-center justify-center w-full px-6 py-3 font-semibold text-white transition-all duration-300 cursor-pointer bg-linear-to-r rounded-xl from-champagne-600 to-champagne-500 hover:from-champagne-500 hover:to-champagne-400 shadow-glow-gold text-[#070614] disabled:opacity-50 disabled:cursor-not-allowed"
       >
         {isSendingEmail ? (
           <>
@@ -123,7 +123,7 @@ const EmailStep: React.FC<EmailStepProps> = ({ sunSign, onBack }) => {
       <button
         type="button"
         onClick={onBack}
-        className="w-full px-6 py-3 font-semibold transition-colors border cursor-pointer rounded-xl bg-white/5 text-cosmic-200 hover:bg-white/10 border-white/10"
+        className="w-full px-6 py-3 font-semibold transition-colors border cursor-pointer rounded-xl bg-[#0d0d26]/50 text-[#dfd9ff] hover:bg-white/10 border-champagne-500/15"
       >
         Înapoi
       </button>

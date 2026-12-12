@@ -310,7 +310,7 @@ const BirthDataStep: React.FC<BirthDataStepProps> = ({ onNext }) => {
     <div className="space-y-5">
       <div>
         <label
-          className="block mb-2 text-sm text-cosmic-300"
+          className="block mb-2 text-sm text-[#dfd9ff]/70"
           htmlFor="fullName"
         >
           Nume complet
@@ -318,7 +318,7 @@ const BirthDataStep: React.FC<BirthDataStepProps> = ({ onNext }) => {
         <input
           type="text"
           id="fullName"
-          className="w-full p-3 border rounded-xl bg-white/5 border-white/15 text-cosmic-100 placeholder-cosmic-500 focus:outline-hidden focus:border-cosmic-500 focus:ring-1 focus:ring-cosmic-500"
+          className="w-full p-3 border rounded-xl bg-[#0d0d26]/50 border-champagne-500/20 text-[#dfd9ff] placeholder-champagne-500 focus:outline-hidden focus:border-champagne-500 focus:ring-1 focus:ring-champagne-500"
           placeholder="Introdu numele tău..."
           value={formState.fullName}
           onChange={(e) =>
@@ -333,7 +333,7 @@ const BirthDataStep: React.FC<BirthDataStepProps> = ({ onNext }) => {
 
       <div>
         <label
-          className="block mb-2 text-sm text-cosmic-300"
+          className="block mb-2 text-sm text-[#dfd9ff]/70"
           htmlFor="birthDate"
         >
           Data nașterii
@@ -354,7 +354,7 @@ const BirthDataStep: React.FC<BirthDataStepProps> = ({ onNext }) => {
 
       <div>
         <label
-          className="block mb-2 text-sm text-cosmic-300"
+          className="block mb-2 text-sm text-[#dfd9ff]/70"
           htmlFor="birthHour"
         >
           Ora nașterii
@@ -375,7 +375,7 @@ const BirthDataStep: React.FC<BirthDataStepProps> = ({ onNext }) => {
 
       <div>
         <label
-          className="block mb-2 text-sm text-cosmic-300"
+          className="block mb-2 text-sm text-[#dfd9ff]/70"
           htmlFor="birthCountry"
         >
           Țara nașterii
@@ -405,7 +405,7 @@ const BirthDataStep: React.FC<BirthDataStepProps> = ({ onNext }) => {
 
       <div>
         <label
-          className="block mb-2 text-sm text-cosmic-300"
+          className="block mb-2 text-sm text-[#dfd9ff]/70"
           htmlFor="birthCounty"
         >
           Județ/Regiune
@@ -436,7 +436,7 @@ const BirthDataStep: React.FC<BirthDataStepProps> = ({ onNext }) => {
 
       <div>
         <label
-          className="block mb-2 text-sm text-cosmic-300"
+          className="block mb-2 text-sm text-[#dfd9ff]/70"
           htmlFor="birthCity"
         >
           Orașul nașterii
@@ -474,7 +474,7 @@ const BirthDataStep: React.FC<BirthDataStepProps> = ({ onNext }) => {
         type="button"
         onClick={handleCalculate}
         disabled={isCalculating}
-        className="flex items-center justify-center w-full px-6 py-3 font-semibold text-white transition-all duration-300 cursor-pointer bg-linear-to-r rounded-xl from-cosmic-600 to-cosmic-500 hover:from-cosmic-500 hover:to-cosmic-400 shadow-glow-purple disabled:opacity-50 disabled:cursor-not-allowed"
+        className="flex items-center justify-center w-full px-6 py-3 font-semibold text-white transition-all duration-300 cursor-pointer bg-linear-to-r rounded-xl from-champagne-600 to-champagne-500 hover:from-champagne-500 hover:to-champagne-400 shadow-glow-gold text-[#070614] disabled:opacity-50 disabled:cursor-not-allowed"
       >
         {isCalculating ? (
           <>

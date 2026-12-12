@@ -106,8 +106,8 @@ const ConfirmationStep: React.FC<TwoPersonsConfirmationStepProps> = ({
             <div className="inline-block">
               <div className="w-12 h-12 border-4 rounded-full animate-spin border-cosmic-600 border-t-cosmic-300"></div>
             </div>
-            <p className="mt-4 text-cosmic-200">Se crează sesiunea ta...</p>
-            <p className="mt-2 text-sm text-cosmic-400">
+            <p className="mt-4 text-[#dfd9ff]">Se crează sesiunea ta...</p>
+            <p className="mt-2 text-sm text-champagne-400">
               Ne conectăm cu sistemul de programare
             </p>
           </div>
@@ -131,7 +131,7 @@ const ConfirmationStep: React.FC<TwoPersonsConfirmationStepProps> = ({
         <div className="flex gap-4">
           <button
             onClick={onBack}
-            className="flex-1 px-6 py-3 transition-colors border cursor-pointer rounded-xl bg-white/5 text-cosmic-200 hover:bg-white/10 border-white/10"
+            className="flex-1 px-6 py-3 transition-colors border cursor-pointer rounded-xl bg-white/5 text-[#dfd9ff] hover:bg-white/10 border-white/10"
           >
             Pasul anterior
           </button>
@@ -165,49 +165,49 @@ const ConfirmationStep: React.FC<TwoPersonsConfirmationStepProps> = ({
         </div>
 
         <div className="p-6 space-y-4 border rounded-xl bg-white/5 border-white/10">
-          <h3 className="font-semibold text-cosmic-200">Detalii sesiune</h3>
+          <h3 className="font-semibold text-[#dfd9ff]">Detalii sesiune</h3>
 
           <div className="grid grid-cols-2 gap-4">
             <div>
-              <p className="mb-1 text-xs font-semibold uppercase text-cosmic-400">
+              <p className="mb-1 text-xs font-semibold uppercase text-champagne-400">
                 Titlu
               </p>
-              <p className="text-cosmic-100">{bookingConfirmation.title}</p>
+              <p className="text-[#dfd9ff]">{bookingConfirmation.title}</p>
             </div>
             <div>
-              <p className="mb-1 text-xs font-semibold uppercase text-cosmic-400">
+              <p className="mb-1 text-xs font-semibold uppercase text-champagne-400">
                 Cand?
               </p>
-              <p className="text-cosmic-100">
+              <p className="text-[#dfd9ff]">
                 {formatDate(bookingConfirmation.startTime)}
               </p>
             </div>
             <div>
-              <p className="mb-1 text-xs font-semibold uppercase text-cosmic-400">
+              <p className="mb-1 text-xs font-semibold uppercase text-champagne-400">
                 Participant
               </p>
-              <p className="text-cosmic-100">
+              <p className="text-[#dfd9ff]">
                 {bookingConfirmation.attendees[0].name}
               </p>
             </div>
             <div>
-              <p className="mb-1 text-xs font-semibold uppercase text-cosmic-400">
+              <p className="mb-1 text-xs font-semibold uppercase text-champagne-400">
                 Email
               </p>
-              <p className="text-sm break-all text-cosmic-100">
+              <p className="text-sm break-all text-[#dfd9ff]">
                 {bookingConfirmation.attendees[0].email}
               </p>
             </div>
             <div>
-              <p className="mb-1 text-xs font-semibold uppercase text-cosmic-400">
+              <p className="mb-1 text-xs font-semibold uppercase text-champagne-400">
                 Zonă orară
               </p>
-              <p className="text-cosmic-100">
+              <p className="text-[#dfd9ff]">
                 {bookingConfirmation.attendees[0].timeZone}
               </p>
             </div>
             <div>
-              <p className="mb-1 text-xs font-semibold uppercase text-cosmic-400">
+              <p className="mb-1 text-xs font-semibold uppercase text-champagne-400">
                 Status
               </p>
               <p className="capitalize text-emerald-400">
@@ -217,35 +217,35 @@ const ConfirmationStep: React.FC<TwoPersonsConfirmationStepProps> = ({
           </div>
 
           <div className="pt-4 border-t border-white/10">
-            <p className="mb-2 text-xs font-semibold uppercase text-cosmic-400">
+            <p className="mb-2 text-xs font-semibold uppercase text-champagne-400">
               Locația
             </p>
-            <p className="font-mono text-xs break-all text-cosmic-300">
+            <p className="font-mono text-xs break-all text-[#dfd9ff]">
               {bookingConfirmation.location}
             </p>
           </div>
         </div>
 
         <div className="p-6 space-y-4 border rounded-xl bg-cosmic-900/30 border-cosmic-700/30">
-          <h3 className="font-semibold text-cosmic-200">Ce urmează?</h3>
+          <h3 className="font-semibold text-[#dfd9ff]">Ce urmează?</h3>
           <ul className="space-y-3">
             <li className="flex gap-3">
-              <span className="font-bold text-cosmic-400">1.</span>
-              <span className="text-sm text-cosmic-300">
+              <span className="font-bold text-champagne-400">1.</span>
+              <span className="text-sm text-[#dfd9ff]">
                 Vei primi o confirmare pe email cu link-ul Zoom și toate
                 detaliile sesiunii
               </span>
             </li>
             <li className="flex gap-3">
-              <span className="font-bold text-cosmic-400">2.</span>
-              <span className="text-sm text-cosmic-300">
+              <span className="font-bold text-champagne-400">2.</span>
+              <span className="text-sm text-[#dfd9ff]">
                 În ziua sesiunii, conectează-te 10 minute mai devreme prin
                 link-ul din email
               </span>
             </li>
             <li className="flex gap-3">
-              <span className="font-bold text-cosmic-400">3.</span>
-              <span className="text-sm text-cosmic-300">
+              <span className="font-bold text-champagne-400">3.</span>
+              <span className="text-sm text-[#dfd9ff]">
                 După sesiune, vei primi o înregistrare dacă ai acordat
                 consimțământul
               </span>
@@ -268,32 +268,32 @@ const ConfirmationStep: React.FC<TwoPersonsConfirmationStepProps> = ({
   return (
     <div className="space-y-6">
       <div>
-        <h3 className="mb-4 text-lg font-semibold text-cosmic-200">
+        <h3 className="mb-4 text-lg font-semibold text-[#dfd9ff]">
           Confirmă datele
         </h3>
-        <p className="mb-6 text-sm text-cosmic-300">
+        <p className="mb-6 text-sm text-[#dfd9ff]">
           Verifică datele completate înainte de a confirma programarea sesiunii.
         </p>
       </div>
 
       <div className="p-4 space-y-4 border rounded-xl sm:p-6 bg-white/5 border-white/10">
-        <h4 className="font-semibold text-cosmic-200">Date personale</h4>
+        <h4 className="font-semibold text-[#dfd9ff]">Date personale</h4>
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
           <div>
-            <p className="mb-1 text-xs uppercase text-cosmic-400">Nume</p>
-            <p className="text-sm wrap-break-word sm:text-base text-cosmic-100">
+            <p className="mb-1 text-xs uppercase text-champagne-400">Nume</p>
+            <p className="text-sm wrap-break-word sm:text-base text-[#dfd9ff]">
               {firstMemberUserInfo.name}
             </p>
           </div>
           <div>
-            <p className="mb-1 text-xs uppercase text-cosmic-400">Email</p>
-            <p className="text-sm break-all sm:text-base text-cosmic-100">
+            <p className="mb-1 text-xs uppercase text-champagne-400">Email</p>
+            <p className="text-sm break-all sm:text-base text-[#dfd9ff]">
               {contactInfo.email}
             </p>
           </div>
           <div>
-            <p className="mb-1 text-xs uppercase text-cosmic-400">Telefon</p>
-            <p className="text-sm sm:text-base text-cosmic-100">
+            <p className="mb-1 text-xs uppercase text-champagne-400">Telefon</p>
+            <p className="text-sm sm:text-base text-[#dfd9ff]">
               {contactInfo.phone}
             </p>
           </div>
@@ -301,27 +301,27 @@ const ConfirmationStep: React.FC<TwoPersonsConfirmationStepProps> = ({
       </div>
 
       <div className="p-4 space-y-4 border rounded-xl sm:p-6 bg-white/5 border-white/10">
-        <h4 className="font-semibold text-cosmic-200">Date naștere membru 1</h4>
+        <h4 className="font-semibold text-[#dfd9ff]">Date naștere membru 1</h4>
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
           <div className="sm:col-span-2">
-            <p className="mb-1 text-xs uppercase text-cosmic-400">Nume</p>
-            <p className="text-sm wrap-break-word sm:text-base text-cosmic-100">
+            <p className="mb-1 text-xs uppercase text-champagne-400">Nume</p>
+            <p className="text-sm wrap-break-word sm:text-base text-[#dfd9ff]">
               {firstMemberUserInfo.name}
             </p>
           </div>
           <div>
-            <p className="mb-1 text-xs uppercase text-cosmic-400">
+            <p className="mb-1 text-xs uppercase text-champagne-400">
               Data nașterii
             </p>
-            <p className="text-sm sm:text-base text-cosmic-100">
+            <p className="text-sm sm:text-base text-[#dfd9ff]">
               {firstMemberUserInfo.birthDate.toLocaleDateString("ro-RO")}
             </p>
           </div>
           <div>
-            <p className="mb-1 text-xs uppercase text-cosmic-400">
+            <p className="mb-1 text-xs uppercase text-champagne-400">
               Ora nașterii
             </p>
-            <p className="text-sm sm:text-base text-cosmic-100">
+            <p className="text-sm sm:text-base text-[#dfd9ff]">
               {firstMemberUserInfo.birthHour.toLocaleTimeString("ro-RO", {
                 hour: "2-digit",
                 minute: "2-digit",
@@ -329,10 +329,10 @@ const ConfirmationStep: React.FC<TwoPersonsConfirmationStepProps> = ({
             </p>
           </div>
           <div className="sm:col-span-2">
-            <p className="mb-1 text-xs uppercase text-cosmic-400">
+            <p className="mb-1 text-xs uppercase text-champagne-400">
               Locul nașterii
             </p>
-            <p className="text-sm wrap-break-word sm:text-base text-cosmic-100">
+            <p className="text-sm wrap-break-word sm:text-base text-[#dfd9ff]">
               {firstMemberUserInfo.location}
             </p>
           </div>
@@ -340,27 +340,27 @@ const ConfirmationStep: React.FC<TwoPersonsConfirmationStepProps> = ({
       </div>
 
       <div className="p-4 space-y-4 border rounded-xl sm:p-6 bg-white/5 border-white/10">
-        <h4 className="font-semibold text-cosmic-200">Date naștere membru 2</h4>
+        <h4 className="font-semibold text-[#dfd9ff]">Date naștere membru 2</h4>
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
           <div className="sm:col-span-2">
-            <p className="mb-1 text-xs uppercase text-cosmic-400">Nume</p>
-            <p className="text-sm wrap-break-word sm:text-base text-cosmic-100">
+            <p className="mb-1 text-xs uppercase text-champagne-400">Nume</p>
+            <p className="text-sm wrap-break-word sm:text-base text-[#dfd9ff]">
               {secondMemberUserInfo.name}
             </p>
           </div>
           <div>
-            <p className="mb-1 text-xs uppercase text-cosmic-400">
+            <p className="mb-1 text-xs uppercase text-champagne-400">
               Data nașterii
             </p>
-            <p className="text-sm sm:text-base text-cosmic-100">
+            <p className="text-sm sm:text-base text-[#dfd9ff]">
               {secondMemberUserInfo.birthDate.toLocaleDateString("ro-RO")}
             </p>
           </div>
           <div>
-            <p className="mb-1 text-xs uppercase text-cosmic-400">
+            <p className="mb-1 text-xs uppercase text-champagne-400">
               Ora nașterii
             </p>
-            <p className="text-sm sm:text-base text-cosmic-100">
+            <p className="text-sm sm:text-base text-[#dfd9ff]">
               {secondMemberUserInfo.birthHour.toLocaleTimeString("ro-RO", {
                 hour: "2-digit",
                 minute: "2-digit",
@@ -368,10 +368,10 @@ const ConfirmationStep: React.FC<TwoPersonsConfirmationStepProps> = ({
             </p>
           </div>
           <div className="sm:col-span-2">
-            <p className="mb-1 text-xs uppercase text-cosmic-400">
+            <p className="mb-1 text-xs uppercase text-champagne-400">
               Locul nașterii
             </p>
-            <p className="text-sm wrap-break-word sm:text-base text-cosmic-100">
+            <p className="text-sm wrap-break-word sm:text-base text-[#dfd9ff]">
               {secondMemberUserInfo.location}
             </p>
           </div>
@@ -379,16 +379,16 @@ const ConfirmationStep: React.FC<TwoPersonsConfirmationStepProps> = ({
       </div>
 
       <div className="p-4 space-y-4 border rounded-xl sm:p-6 bg-white/5 border-white/10">
-        <h4 className="font-semibold text-cosmic-200">Motivul discuției</h4>
-        <p className="text-sm text-cosmic-100">{bookingQuestions.notes}</p>
+        <h4 className="font-semibold text-[#dfd9ff]">Motivul discuției</h4>
+        <p className="text-sm text-[#dfd9ff]">{bookingQuestions.notes}</p>
       </div>
 
       <div className="p-4 space-y-4 border rounded-xl sm:p-6 bg-white/5 border-white/10">
-        <h4 className="font-semibold text-cosmic-200">Programare</h4>
+        <h4 className="font-semibold text-[#dfd9ff]">Programare</h4>
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
           <div>
-            <p className="mb-1 text-xs uppercase text-cosmic-400">Data</p>
-            <p className="text-sm sm:text-base text-cosmic-100">
+            <p className="mb-1 text-xs uppercase text-champagne-400">Data</p>
+            <p className="text-sm sm:text-base text-[#dfd9ff]">
               {new Date(selectedSlot.time).toLocaleDateString("ro-RO", {
                 weekday: "long",
                 year: "numeric",
@@ -398,8 +398,8 @@ const ConfirmationStep: React.FC<TwoPersonsConfirmationStepProps> = ({
             </p>
           </div>
           <div>
-            <p className="mb-1 text-xs uppercase text-cosmic-400">Ora</p>
-            <p className="text-sm sm:text-base text-cosmic-100">
+            <p className="mb-1 text-xs uppercase text-champagne-400">Ora</p>
+            <p className="text-sm sm:text-base text-[#dfd9ff]">
               {new Date(selectedSlot.time).toLocaleTimeString("ro-RO", {
                 hour: "2-digit",
                 minute: "2-digit",
@@ -412,7 +412,7 @@ const ConfirmationStep: React.FC<TwoPersonsConfirmationStepProps> = ({
       <div className="flex gap-4 pt-4">
         <button
           onClick={onBack}
-          className="flex-1 px-6 py-3 transition-colors border cursor-pointer rounded-xl bg-white/5 text-cosmic-200 hover:bg-white/10 border-white/10"
+          className="flex-1 px-6 py-3 transition-colors border cursor-pointer rounded-xl bg-white/5 text-[#dfd9ff] hover:bg-white/10 border-white/10"
         >
           Pasul anterior
         </button>

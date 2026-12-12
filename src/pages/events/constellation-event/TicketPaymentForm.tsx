@@ -50,11 +50,11 @@ const TicketPaymentForm: React.FC<TicketPaymentFormProps> = ({
     <div>
       <div className="p-4 mb-6 border rounded-xl bg-white/5 border-white/10">
         <div className="pb-4 mb-4 border-b border-white/10">
-          <p className="text-sm text-cosmic-200">
+          <p className="text-sm text-[#dfd9ff]">
             <span className="font-semibold">Plată pentru:</span> {ticketCount}{" "}
             bilet(e) x {event?.price || 70} €
           </p>
-          <p className="mt-2 text-lg font-bold text-gold-400">
+          <p className="mt-2 text-lg font-bold text-champagne-400">
             Total: {(amount / 100).toFixed(2)} €
           </p>
         </div>
@@ -67,7 +67,7 @@ const TicketPaymentForm: React.FC<TicketPaymentFormProps> = ({
             <button
               type="button"
               onClick={() => window.location.reload()}
-              className="px-6 py-3 transition-colors border cursor-pointer rounded-xl bg-white/5 text-cosmic-200 hover:bg-white/10 border-white/10"
+              className="px-6 py-3 transition-colors border cursor-pointer rounded-xl bg-white/5 text-[#dfd9ff] hover:bg-white/10 border-white/10"
             >
               Reîncarcă pagina
             </button>
@@ -98,7 +98,7 @@ const TicketPaymentForm: React.FC<TicketPaymentFormProps> = ({
       <button
         type="button"
         onClick={() => { setPaymentError(""); onBack(); }}
-        className="w-full px-6 py-3 font-semibold transition-colors border cursor-pointer rounded-xl bg-white/5 text-cosmic-200 hover:bg-white/10 border-white/10"
+        className="w-full px-6 py-3 font-semibold transition-colors border cursor-pointer rounded-xl bg-white/5 text-[#dfd9ff] hover:bg-white/10 border-white/10"
       >
         Înapoi
       </button>

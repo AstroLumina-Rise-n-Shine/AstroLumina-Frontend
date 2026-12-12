@@ -60,11 +60,11 @@ const PaymentForm: React.FC<PaymentFormProps> = ({
     <form onSubmit={handleSubmit}>
       <div className="p-4 mb-6 border rounded-xl bg-white/5 border-white/10">
         <div className="pb-4 mb-6 border-b border-white/10">
-          <p className="text-sm text-cosmic-200">
+          <p className="text-sm text-[#dfd9ff]">
             <span className="font-semibold">Plată pentru:</span> Astrograma
             Relațională
           </p>
-          <p className="mt-2 text-xs text-cosmic-300">
+          <p className="mt-2 text-xs text-[#dfd9ff]">
             {new Date(selectedSlot.time).toLocaleDateString("ro-RO")} ora{" "}
             {new Date(selectedSlot.time).toLocaleTimeString("ro-RO", {
               hour: "2-digit",
@@ -80,7 +80,7 @@ const PaymentForm: React.FC<PaymentFormProps> = ({
             <button
               type="button"
               onClick={() => window.location.reload()}
-              className="px-6 py-3 transition-colors border cursor-pointer rounded-xl bg-white/5 text-cosmic-200 hover:bg-white/10 border-white/10"
+              className="px-6 py-3 transition-colors border cursor-pointer rounded-xl bg-white/5 text-[#dfd9ff] hover:bg-white/10 border-white/10"
             >
               Reîncarcă pagina
             </button>
@@ -108,7 +108,7 @@ const PaymentForm: React.FC<PaymentFormProps> = ({
         <button
           type="button"
           onClick={() => { setPaymentError(""); onBack(); }}
-          className="flex-1 px-6 py-3 transition-colors border cursor-pointer rounded-xl bg-white/5 text-cosmic-200 hover:bg-white/10 border-white/10"
+          className="flex-1 px-6 py-3 transition-colors border cursor-pointer rounded-xl bg-white/5 text-[#dfd9ff] hover:bg-white/10 border-white/10"
         >
           Pasul anterior
         </button>
@@ -123,7 +123,7 @@ const PaymentForm: React.FC<PaymentFormProps> = ({
         >
           Pasul următor
           {!isComplete && (
-            <div className="absolute px-3 py-2 text-xs text-center transition-opacity -translate-x-1/2 rounded-lg opacity-0 pointer-events-none -top-10 left-1/2 w-max whitespace-nowrap bg-cosmic-900/90 text-cosmic-200 group-hover:opacity-100">
+            <div className="absolute px-3 py-2 text-xs text-center transition-opacity -translate-x-1/2 rounded-lg opacity-0 pointer-events-none -top-10 left-1/2 w-max whitespace-nowrap bg-cosmic-900/90 text-[#dfd9ff] group-hover:opacity-100">
               Plata este obligatorie pentru a continua
             </div>
           )}
