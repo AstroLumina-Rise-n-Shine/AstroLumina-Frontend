@@ -194,7 +194,8 @@ function App() {
             </div>
           </div>
 
-          <div className="absolute bottom-0 left-0 w-full h-48 pointer-events-none bg-linear-to-t to-transparent from-midnight-950 via-midnight-950/80"></div>
+          <div className="absolute bottom-0 left-0 w-full h-48 pointer-events-none bg-linear-to-t to-transparent from-[#070614] via-[#070614]/80"></div>
+          <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-px hairline-fade"></div>
         </section>
 
         {/* ═══════ SERVICES SECTION ═══════ */}
