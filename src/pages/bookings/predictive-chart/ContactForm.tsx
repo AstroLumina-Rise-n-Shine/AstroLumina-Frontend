@@ -126,7 +126,7 @@ const ContactForm: React.FC<ContactFormProps> = ({
       <div className="flex flex-col gap-3 sm:flex-row">
         <div className="sm:w-1/3">
           <label
-            className="block mb-2 text-sm text-cosmic-300"
+            className="block mb-2 text-sm text-[#dfd9ff]"
             htmlFor="countryCode"
           >
             Codul țării
@@ -135,7 +135,7 @@ const ContactForm: React.FC<ContactFormProps> = ({
             id="countryCode"
             value={countryCode.value}
             onChange={(e) => handleCountryCodeChange(e.target.value)}
-            className="w-full p-3 transition-colors border cursor-pointer rounded-xl bg-white/5 border-white/15 text-cosmic-100 focus:outline-hidden focus:border-cosmic-500 focus:ring-1 focus:ring-cosmic-500"
+            className="w-full p-3 transition-colors border cursor-pointer rounded-xl bg-white/5 border-white/15 text-[#dfd9ff] focus:outline-hidden focus:border-champagne-500 focus:ring-1 focus:ring-cosmic-500"
             style={{
               backgroundColor: "rgba(255,255,255,0.05)",
               color: "#e9d5ff",
@@ -170,17 +170,17 @@ const ContactForm: React.FC<ContactFormProps> = ({
         </div>
 
         <div className="sm:flex-1">
-          <label className="block mb-2 text-sm text-cosmic-300" htmlFor="phone">
+          <label className="block mb-2 text-sm text-[#dfd9ff]" htmlFor="phone">
             Număr de telefon{" "}
-            <span className="text-cosmic-500">(fără prefix)</span>
+            <span className="text-champagne-500">(fără prefix)</span>
           </label>
           <input
             type="tel"
             id="phone"
-            className={`w-full p-3 rounded-xl border transition-colors bg-white/5 text-cosmic-100 placeholder-cosmic-500 focus:outline-hidden focus:ring-1 ${
+            className={`w-full p-3 rounded-xl border transition-colors bg-white/5 text-[#dfd9ff] placeholder-cosmic-500 focus:outline-hidden focus:ring-1 ${
               phoneError
                 ? "border-red-500 focus:border-red-500 focus:ring-red-500"
-                : "border-white/15 focus:border-cosmic-500 focus:ring-cosmic-500"
+                : "border-white/15 focus:border-champagne-500 focus:ring-cosmic-500"
             }`}
             placeholder={`${countryCode.digitCount} cifre`}
             value={formatPhoneDisplay(phone)}
@@ -194,16 +194,16 @@ const ContactForm: React.FC<ContactFormProps> = ({
       </div>
 
       <div>
-        <label className="block mb-2 text-sm text-cosmic-300" htmlFor="email">
+        <label className="block mb-2 text-sm text-[#dfd9ff]" htmlFor="email">
           Email
         </label>
         <input
           type="email"
           id="email"
-          className={`w-full p-3 rounded-xl border transition-colors bg-white/5 text-cosmic-100 placeholder-cosmic-500 focus:outline-hidden focus:ring-1 ${
+          className={`w-full p-3 rounded-xl border transition-colors bg-white/5 text-[#dfd9ff] placeholder-cosmic-500 focus:outline-hidden focus:ring-1 ${
             emailError
               ? "border-red-500 focus:border-red-500 focus:ring-red-500"
-              : "border-white/15 focus:border-cosmic-500 focus:ring-cosmic-500"
+              : "border-white/15 focus:border-champagne-500 focus:ring-cosmic-500"
           }`}
           placeholder="email@exemplu.ro"
           value={email}
@@ -222,7 +222,7 @@ const ContactForm: React.FC<ContactFormProps> = ({
         <button
           type="button"
           onClick={onBack}
-          className="flex-1 px-6 py-3 transition-colors border cursor-pointer rounded-xl bg-white/5 text-cosmic-200 hover:bg-white/10 border-white/10"
+          className="flex-1 px-6 py-3 transition-colors border cursor-pointer rounded-xl bg-white/5 text-[#dfd9ff] hover:bg-white/10 border-white/10"
         >
           Pasul anterior
         </button>

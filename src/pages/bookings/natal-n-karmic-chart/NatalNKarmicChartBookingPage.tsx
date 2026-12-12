@@ -108,7 +108,7 @@ const NatalNKarmicChartBookingPage = () => {
   };
 
   return (
-    <div className="min-h-screen text-white bg-midnight-950">
+    <div className="min-h-screen text-white bg-[#070614]">
       <Navbar isScrolled={true} />
 
       <main className="container px-6 pt-24 pb-16 mx-auto">
@@ -116,21 +116,21 @@ const NatalNKarmicChartBookingPage = () => {
           <h1 className="text-4xl font-bold text-transparent bg-clip-text bg-linear-to-r font-display from-cosmic-300 to-gold-400">
             Astrograma Natală și Karmică
           </h1>
-          <p className="max-w-2xl mx-auto mt-4 text-cosmic-300">
+          <p className="max-w-2xl mx-auto mt-4 text-[#dfd9ff]">
             Sesiune live în care aducem claritate și direcție prin înțelegerea
             astrogramei tale!
           </p>
         </div>
 
         <div className="mx-auto max-w-7xl">
-          <div className="overflow-hidden glass-card">
+          <div className="overflow-hidden celestial-card">
             <div className="flex flex-col md:flex-row">
               {/* Left Panel */}
               <div className="flex flex-col justify-center p-8 bg-linear-to-br to-transparent md:flex md:w-1/2 from-cosmic-900/30">
                 <h2 className="mb-6 text-3xl font-bold text-white font-display">
                   Astrograma Natală și Karmică
                 </h2>
-                <div className="mb-8 space-y-4 leading-relaxed text-cosmic-200/80">
+                <div className="mb-8 space-y-4 leading-relaxed text-[#dfd9ff]/80">
                   <p>
                     În această sesiune live, explorăm împreună harta ta natală –
                     "poza cerului" din momentul nașterii tale. Fiecare planetă
@@ -188,13 +188,13 @@ const NatalNKarmicChartBookingPage = () => {
                             ? "step-active text-white"
                             : step.num < currentStep
                               ? "step-completed text-white"
-                              : "step-pending text-cosmic-400"
+                              : "step-pending text-champagne-400"
                         }`}
                       >
                         {step.num < currentStep ? "✓" : step.num}
                       </div>
                       <span
-                        className={`text-sm ${step.num === currentStep ? "text-white" : "text-cosmic-400"}`}
+                        className={`text-sm ${step.num === currentStep ? "text-white" : "text-champagne-400"}`}
                       >
                         {step.label}
                       </span>
@@ -216,7 +216,7 @@ const NatalNKarmicChartBookingPage = () => {
                             ? "step-active text-white"
                             : step < currentStep
                               ? "step-completed text-white"
-                              : "step-pending text-cosmic-400"
+                              : "step-pending text-champagne-400"
                         }`}
                       >
                         {step < currentStep ? "✓" : step}

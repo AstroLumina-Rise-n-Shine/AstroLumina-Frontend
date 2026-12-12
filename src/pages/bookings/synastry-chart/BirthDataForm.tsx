@@ -502,7 +502,7 @@ const BirthDataForm: React.FC<BirthDataFormProps> = ({
     <div className="space-y-5">
       <div>
         <label
-          className="block mb-2 text-sm text-cosmic-300"
+          className="block mb-2 text-sm text-[#dfd9ff]"
           htmlFor="fullName"
         >
           Nume complet
@@ -510,7 +510,7 @@ const BirthDataForm: React.FC<BirthDataFormProps> = ({
         <input
           type="text"
           id="fullName"
-          className="w-full p-3 transition-colors border rounded-xl bg-white/5 border-white/15 text-cosmic-100 placeholder-cosmic-500 focus:outline-hidden focus:border-cosmic-500 focus:ring-1 focus:ring-cosmic-500"
+          className="w-full p-3 transition-colors border rounded-xl bg-white/5 border-white/15 text-[#dfd9ff] placeholder-cosmic-500 focus:outline-hidden focus:border-champagne-500 focus:ring-1 focus:ring-cosmic-500"
           placeholder="Introdu numele tău..."
           value={formState.fullName}
           onChange={(e) => handleFormChange("fullName", e.target.value)}
@@ -523,7 +523,7 @@ const BirthDataForm: React.FC<BirthDataFormProps> = ({
 
       <div>
         <label
-          className="block mb-2 text-sm text-cosmic-300"
+          className="block mb-2 text-sm text-[#dfd9ff]"
           htmlFor="birthDate"
         >
           Data nașterii
@@ -542,7 +542,7 @@ const BirthDataForm: React.FC<BirthDataFormProps> = ({
 
       <div>
         <label
-          className="block mb-2 text-sm text-cosmic-300"
+          className="block mb-2 text-sm text-[#dfd9ff]"
           htmlFor="birthHour"
         >
           Ora nașterii
@@ -561,7 +561,7 @@ const BirthDataForm: React.FC<BirthDataFormProps> = ({
 
       <div>
         <label
-          className="block mb-2 text-sm text-cosmic-300"
+          className="block mb-2 text-sm text-[#dfd9ff]"
           htmlFor="birthCountry"
         >
           Țara nașterii
@@ -592,7 +592,7 @@ const BirthDataForm: React.FC<BirthDataFormProps> = ({
 
       <div>
         <label
-          className="block mb-2 text-sm text-cosmic-300"
+          className="block mb-2 text-sm text-[#dfd9ff]"
           htmlFor="birthCounty"
         >
           Județ/Regiune
@@ -624,7 +624,7 @@ const BirthDataForm: React.FC<BirthDataFormProps> = ({
 
       <div>
         <label
-          className="block mb-2 text-sm text-cosmic-300"
+          className="block mb-2 text-sm text-[#dfd9ff]"
           htmlFor="birthCity"
         >
           Orașul nașterii
@@ -665,7 +665,7 @@ const BirthDataForm: React.FC<BirthDataFormProps> = ({
           <button
             type="button"
             onClick={onBack}
-            className="flex-1 px-6 py-3 transition-colors border cursor-pointer rounded-xl bg-white/5 text-cosmic-200 hover:bg-white/10 border-white/10"
+            className="flex-1 px-6 py-3 transition-colors border cursor-pointer rounded-xl bg-white/5 text-[#dfd9ff] hover:bg-white/10 border-white/10"
           >
             Pasul anterior
           </button>

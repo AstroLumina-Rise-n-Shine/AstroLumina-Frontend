@@ -90,7 +90,7 @@ const ConstellationBookingPage: React.FC = () => {
 
   if (loading) {
     return (
-      <div className="min-h-screen text-white bg-midnight-950">
+      <div className="min-h-screen text-white bg-[#070614]">
         <div className="flex items-center justify-center pt-48">
           <LoadingAnimation />
         </div>
@@ -100,18 +100,18 @@ const ConstellationBookingPage: React.FC = () => {
 
   if (currentStep === 1 && eventFull) {
     return (
-      <div className="min-h-screen text-white bg-midnight-950">
+      <div className="min-h-screen text-white bg-[#070614]">
         <Navbar isScrolled={true} />
 
         <main className="container px-6 pt-24 pb-16 mx-auto">
           <div className="mx-auto max-w-7xl">
-            <div className="overflow-hidden glass-card">
+            <div className="overflow-hidden celestial-card">
               <div className="flex flex-col md:flex-row">
                 <div className="flex flex-col justify-center p-8 bg-linear-to-br to-transparent md:flex md:w-1/2 from-cosmic-900/30">
                   <h2 className="mb-6 text-3xl font-bold text-white font-display">
                     {event?.title || "Eveniment Constelații"}
                   </h2>
-                  <div className="space-y-4 leading-relaxed text-cosmic-200/80">
+                  <div className="space-y-4 leading-relaxed text-[#dfd9ff]/80">
                     <p>
                       Ne pare rău, toate cele 20 de locuri au fost rezervate
                       pentru acest eveniment.
@@ -128,7 +128,7 @@ const ConstellationBookingPage: React.FC = () => {
                     <h1 className="mb-4 text-2xl font-bold text-white font-display">
                       Evenimentul este plin
                     </h1>
-                    <p className="mb-8 text-cosmic-300">
+                    <p className="mb-8 text-[#dfd9ff]">
                       Toate cele 20 de locuri au fost rezervate.
                     </p>
                     <button
@@ -148,7 +148,7 @@ const ConstellationBookingPage: React.FC = () => {
   }
 
   return (
-    <div className="min-h-screen text-white bg-midnight-950">
+    <div className="min-h-screen text-white bg-[#070614]">
       <Navbar isScrolled={true} />
 
       <main className="container px-6 pt-24 pb-16 mx-auto">
@@ -156,7 +156,7 @@ const ConstellationBookingPage: React.FC = () => {
           <h1 className="text-4xl font-bold text-transparent bg-clip-text bg-linear-to-r font-display from-cosmic-300 to-gold-400">
             Rezervare Eveniment
           </h1>
-          <p className="max-w-2xl mx-auto mt-4 text-cosmic-300">
+          <p className="max-w-2xl mx-auto mt-4 text-[#dfd9ff]">
             {event?.title || "Eveniment Constelații"} -{" "}
             {event?.date.toLocaleDateString("ro-RO", {
               day: "numeric",
@@ -167,13 +167,13 @@ const ConstellationBookingPage: React.FC = () => {
         </div>
 
         <div className="mx-auto max-w-7xl">
-          <div className="overflow-hidden glass-card">
+          <div className="overflow-hidden celestial-card">
             <div className="flex flex-col md:flex-row">
               <div className="flex flex-col justify-center p-8 bg-linear-to-br to-transparent md:flex md:w-1/2 from-cosmic-900/30">
                 <h2 className="mb-6 text-3xl font-bold text-white font-display">
                   {event?.title || "Constelații"}
                 </h2>
-                <div className="mb-8 space-y-4 leading-relaxed text-cosmic-200/80">
+                <div className="mb-8 space-y-4 leading-relaxed text-[#dfd9ff]/80">
                   <p>
                     O seară magică de explorare a energiilor cosmice. Vom
                     analiza configurațiile astrale curente și impactul lor
@@ -202,7 +202,7 @@ const ConstellationBookingPage: React.FC = () => {
                             ? "step-active text-white"
                             : step.num < currentStep
                               ? "step-completed text-white"
-                              : "step-pending text-cosmic-400"
+                              : "step-pending text-champagne-400"
                         }`}
                       >
                         {step.num < currentStep ? "✓" : step.num}
@@ -211,7 +211,7 @@ const ConstellationBookingPage: React.FC = () => {
                         className={`text-sm ${
                           step.num === currentStep
                             ? "text-white"
-                            : "text-cosmic-400"
+                            : "text-champagne-400"
                         }`}
                       >
                         {step.label}
@@ -232,7 +232,7 @@ const ConstellationBookingPage: React.FC = () => {
                             ? "step-active text-white"
                             : step.num < currentStep
                               ? "step-completed text-white"
-                              : "step-pending text-cosmic-400"
+                              : "step-pending text-champagne-400"
                         }`}
                       >
                         {step.num < currentStep ? "✓" : step.num}

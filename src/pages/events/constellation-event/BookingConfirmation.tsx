@@ -80,13 +80,13 @@ const BookingConfirmation: React.FC<BookingConfirmationProps> = ({
         <div className="inline-block">
           <div className="w-12 h-12 border-4 rounded-full animate-spin border-cosmic-600 border-t-cosmic-300"></div>
         </div>
-        <p className="mt-4 text-cosmic-200">Se confirmă rezervarea...</p>
+        <p className="mt-4 text-[#dfd9ff]">Se confirmă rezervarea...</p>
       </div>
     );
   }
 
   return (
-    <div className="p-8 text-center glass-card">
+    <div className="p-8 text-center celestial-card">
       <div className="flex items-center justify-center w-16 h-16 mx-auto mb-6 rounded-full bg-emerald-500/20">
         <CheckCircle className="w-8 h-8 text-emerald-400" />
       </div>
@@ -95,14 +95,14 @@ const BookingConfirmation: React.FC<BookingConfirmationProps> = ({
         Rezervare confirmată!
       </h1>
 
-      <p className="mb-6 text-cosmic-300">
+      <p className="mb-6 text-[#dfd9ff]">
         {ticketCount} bilet(e) rezervat(e) pentru{" "}
         {event?.title || "Constelații"}
       </p>
 
       <div className="p-4 mb-8 text-left rounded-lg bg-white/5">
         <h3 className="mb-3 font-semibold text-white">Detalii rezervare:</h3>
-        <ul className="space-y-2 text-sm text-cosmic-300">
+        <ul className="space-y-2 text-sm text-[#dfd9ff]">
           <li>Eveniment: {event?.title}</li>
           <li>
             Data:{" "}
@@ -118,7 +118,7 @@ const BookingConfirmation: React.FC<BookingConfirmationProps> = ({
         </ul>
       </div>
 
-      <div className="mb-6 text-sm text-cosmic-300">
+      <div className="mb-6 text-sm text-[#dfd9ff]">
         {emailSent ? (
           <p className="flex items-center justify-center gap-2 text-emerald-400">
             <Mail className="w-4 h-4" />
@@ -143,7 +143,7 @@ const BookingConfirmation: React.FC<BookingConfirmationProps> = ({
         {onBack && (
           <button
             onClick={() => navigate("/evenimente")}
-            className="w-full py-3 transition-colors border cursor-pointer rounded-xl bg-white/5 text-cosmic-200 hover:bg-white/10 border-white/10"
+            className="w-full py-3 transition-colors border cursor-pointer rounded-xl bg-white/5 text-[#dfd9ff] hover:bg-white/10 border-white/10"
           >
             Vezi toate evenimentele
           </button>
