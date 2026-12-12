@@ -156,10 +156,10 @@ const RevolutEmbeddedCheckout: React.FC<RevolutEmbeddedCheckoutProps> = ({
   return (
     <div
       className={cn(
-        "relative min-h-[300px] rounded-2xl bg-[#0d0d26]/60 border border-champagne-500/20 overflow-hidden",
+        "relative rounded-2xl bg-white border border-champagne-500/20 shadow-[0_12px_40px_rgba(3,2,12,0.55)] overflow-hidden",
         className
       )}
-      style={{ margin: "1rem 0" }}
+      style={{ margin: "1.25rem 0" }}
     >
       {/*
        * Revolut's embed script clears `target.innerHTML` when it mounts, so
@@ -167,13 +167,13 @@ const RevolutEmbeddedCheckout: React.FC<RevolutEmbeddedCheckoutProps> = ({
        * the loading indicator inside it made React remove a node the SDK had
        * already deleted (NotFoundError: removeChild).
        */}
-      <div ref={containerRef} className="min-h-[300px]" />
+      <div ref={containerRef} className="p-4 sm:p-6 min-h-[300px]" />
 
       {isLoading && !checkoutError && (
-        <div className="absolute inset-0 flex flex-col items-center justify-center rounded-2xl bg-[#0d0d26]/80 backdrop-blur-sm pointer-events-none">
+        <div className="absolute inset-0 flex flex-col items-center justify-center rounded-2xl bg-white/90 backdrop-blur-sm pointer-events-none">
           <div className="flex items-center gap-2 animate-pulse">
-            <Loader2 className="w-5 h-5 text-champagne-400" />
-            <span className="text-[#dfd9ff]/70 text-sm font-medium">Se initializează plata...</span>
+            <Loader2 className="w-5 h-5 text-champagne-500" />
+            <span className="text-[#0d0d26]/70 text-sm font-medium">Se initializează plata...</span>
           </div>
         </div>
       )}
