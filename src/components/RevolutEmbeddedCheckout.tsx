@@ -156,7 +156,7 @@ const RevolutEmbeddedCheckout: React.FC<RevolutEmbeddedCheckoutProps> = ({
   return (
     <div
       className={cn(
-        "relative min-h-[300px] rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm",
+        "relative min-h-[300px] rounded-2xl bg-[#0d0d26]/60 border border-champagne-500/20 overflow-hidden",
         className
       )}
       style={{ margin: "1rem 0" }}
@@ -170,10 +170,10 @@ const RevolutEmbeddedCheckout: React.FC<RevolutEmbeddedCheckoutProps> = ({
       <div ref={containerRef} className="min-h-[300px]" />
 
       {isLoading && !checkoutError && (
-        <div className="absolute inset-0 flex flex-col items-center justify-center rounded-2xl bg-white/5 backdrop-blur-sm pointer-events-none">
+        <div className="absolute inset-0 flex flex-col items-center justify-center rounded-2xl bg-[#0d0d26]/80 backdrop-blur-sm pointer-events-none">
           <div className="flex items-center gap-2 animate-pulse">
-            <Loader2 className="w-5 h-5 text-cosmic-500" />
-            <span className="text-cosmic-300/80 text-sm font-medium">Se initializează plata...</span>
+            <Loader2 className="w-5 h-5 text-champagne-400" />
+            <span className="text-[#dfd9ff]/70 text-sm font-medium">Se initializează plata...</span>
           </div>
         </div>
       )}

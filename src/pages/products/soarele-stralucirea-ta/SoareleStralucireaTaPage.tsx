@@ -28,30 +28,30 @@ const SoareleStralucireaTaPage = () => {
   };
 
   return (
-    <div className="min-h-screen text-white bg-midnight-950">
+    <div className="min-h-screen text-white bg-[#070614]">
       <Navbar isScrolled={true} />
 
       <main className="container px-6 pt-24 pb-16 mx-auto">
         <div className="mb-8 text-center">
-          <h1 className="text-4xl font-bold text-transparent bg-clip-text bg-linear-to-r font-display from-cosmic-300 to-gold-400">
+          <h1 className="text-4xl font-bold text-transparent bg-clip-text bg-linear-to-r font-display from-champagne-300 to-champagne-500">
             Soarele, Strălucirea Ta
           </h1>
-          <p className="max-w-2xl mx-auto mt-4 text-cosmic-300">
+          <p className="max-w-2xl mx-auto mt-4 text-[#dfd9ff]/70">
             Descoperă care este zodia Soarelui tău și cadoul pe care ți-l oferim
           </p>
         </div>
 
         <div className="mx-auto max-w-7xl">
-          <div className="overflow-hidden glass-card">
+          <div className="overflow-hidden celestial-card">
             <div className="flex flex-col md:flex-row">
               <div
                 aria-label="Panoul de informare"
-                className="flex-col justify-center p-8 bg-linear-to-br to-transparent md:flex md:w-1/2 from-cosmic-900/30"
+                className="flex-col justify-center p-8 bg-linear-to-br to-transparent md:flex md:w-1/2 from-velvet"
               >
                 <h2 className="mb-6 text-3xl font-bold text-white font-display">
                   Soarele, Strălucirea Ta
                 </h2>
-                <div className="mb-8 space-y-4 leading-relaxed text-cosmic-200/80">
+                <div className="mb-8 space-y-4 leading-relaxed text-[#dfd9ff]/80">
                   <p>
                     Soarele natal reprezintă esența ta - cine ești tu cu
                     adevărat, forța ta interioară și modul în care te exprimi în
@@ -85,13 +85,13 @@ const SoareleStralucireaTaPage = () => {
                             ? "step-active text-white"
                             : step.num < currentStep
                               ? "step-completed text-white"
-                              : "step-pending text-cosmic-400"
+                              : "step-pending text-champagne-400"
                         }`}
                       >
                         {step.num < currentStep ? "✓" : step.num}
                       </div>
                       <span
-                        className={`text-sm ${step.num === currentStep ? "text-white" : "text-cosmic-400"}`}
+                        className={`text-sm ${step.num === currentStep ? "text-white" : "text-champagne-400"}`}
                       >
                         {step.label}
                       </span>
@@ -114,16 +114,16 @@ const SoareleStralucireaTaPage = () => {
                             ? "step-active text-white"
                             : step < currentStep
                               ? "step-completed text-white"
-                              : "step-pending text-cosmic-400"
+                              : "step-pending text-champagne-400"
                         }`}
                       >
                         {step < currentStep ? "✓" : step}
                       </div>
                     ))}
                   </div>
-                  <div className="h-1 rounded-full bg-white/10">
+                  <div className="h-1 rounded-full bg-champagne-500/15">
                     <div
-                      className="h-full transition-all duration-500 rounded-full bg-linear-to-r from-cosmic-500 to-cosmic-400"
+                      className="h-full transition-all duration-500 rounded-full bg-linear-to-r from-champagne-500 to-champagne-400"
                       style={{ width: `${((currentStep - 1) / 1) * 100}%` }}
                     />
                   </div>

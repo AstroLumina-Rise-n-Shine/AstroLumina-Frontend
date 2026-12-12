@@ -41,12 +41,12 @@ const PaymentStep: React.FC<PaymentStepProps> = ({ onComplete }) => {
 
   return (
     <div id="checkout">
-      <div className="p-6 mb-6 rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm">
-        <CardHeader className="pb-4 mb-6 border-b border-white/10">
-          <CardTitle className="text-lg font-semibold text-white">
+      <div className="mb-6">
+        <CardHeader className="pb-4 mb-6 border-b border-champagne-500/15">
+          <CardTitle className="text-lg font-semibold champagne-gradient-text">
             Produs: {product.name}
           </CardTitle>
-          <p className="mt-2 text-xs text-cosmic-300">
+          <p className="mt-2 text-sm text-champagne-400 font-medium">
             Preț: €{(product.amount / 100).toFixed(2)}
           </p>
         </CardHeader>
@@ -61,7 +61,7 @@ const PaymentStep: React.FC<PaymentStepProps> = ({ onComplete }) => {
               <div className="space-y-2">
                 <label
                   htmlFor="checkout-email"
-                  className="block text-sm font-medium text-cosmic-300"
+                  className="block text-sm font-medium text-[#dfd9ff]/70"
                 >
                   Email pentru confirmare și livrare
                 </label>
@@ -70,7 +70,7 @@ const PaymentStep: React.FC<PaymentStepProps> = ({ onComplete }) => {
                   {...form.register("email")}
                   type="email"
                   placeholder="email@exemplu.ro"
-                  className="w-full"
+                  className="w-full celestial-input"
                   aria-invalid={form.formState.errors.email ? "true" : "false"}
                 />
                 {form.formState.errors.email && (
@@ -89,13 +89,13 @@ const PaymentStep: React.FC<PaymentStepProps> = ({ onComplete }) => {
                 </div>
               )}
 
-              <Button type="submit" variant="luxury" size="lg" className="w-full">
+              <Button type="submit" variant="gold" size="lg" className="w-full text-[#070614]">
                 Continuă către plată
               </Button>
             </form>
           ) : (
             <>
-              <div className="flex flex-wrap items-center justify-between gap-3 mb-4 text-sm text-cosmic-300">
+              <div className="flex flex-wrap items-center justify-between gap-3 mb-4 text-sm text-[#dfd9ff]/70">
                 <span>
                   Plătești ca{" "}
                   <strong className="font-semibold text-white">
@@ -108,11 +108,13 @@ const PaymentStep: React.FC<PaymentStepProps> = ({ onComplete }) => {
                     setPaymentError("");
                     setCustomerEmail(null);
                   }}
-                  className="underline cursor-pointer hover:text-white"
+                  className="underline cursor-pointer hover:text-champagne-400 text-champagne-400"
                 >
                   Schimbă emailul
                 </button>
               </div>
+
+              <div className="section-label mb-4">Plată securizată</div>
 
               <RevolutEmbeddedCheckout
                 amount={product.amount}
