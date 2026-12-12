@@ -367,7 +367,7 @@ const LunarDataForm: React.FC<LunarDataFormProps> = ({
     <div className="space-y-5">
       <div>
         <label
-          className="block mb-2 text-sm text-cosmic-300"
+          className="block mb-2 text-sm text-[#dfd9ff]"
           htmlFor="birthDate"
         >
           Data
@@ -386,7 +386,7 @@ const LunarDataForm: React.FC<LunarDataFormProps> = ({
 
       <div>
         <label
-          className="block mb-2 text-sm text-cosmic-300"
+          className="block mb-2 text-sm text-[#dfd9ff]"
           htmlFor="birthHour"
         >
           Ora
@@ -405,7 +405,7 @@ const LunarDataForm: React.FC<LunarDataFormProps> = ({
 
       <div>
         <label
-          className="block mb-2 text-sm text-cosmic-300"
+          className="block mb-2 text-sm text-[#dfd9ff]"
           htmlFor="birthCountry"
         >
           Țara
@@ -436,7 +436,7 @@ const LunarDataForm: React.FC<LunarDataFormProps> = ({
 
       <div>
         <label
-          className="block mb-2 text-sm text-cosmic-300"
+          className="block mb-2 text-sm text-[#dfd9ff]"
           htmlFor="birthCounty"
         >
           Județ/Regiune
@@ -468,7 +468,7 @@ const LunarDataForm: React.FC<LunarDataFormProps> = ({
 
       <div>
         <label
-          className="block mb-2 text-sm text-cosmic-300"
+          className="block mb-2 text-sm text-[#dfd9ff]"
           htmlFor="birthCity"
         >
           Oraș

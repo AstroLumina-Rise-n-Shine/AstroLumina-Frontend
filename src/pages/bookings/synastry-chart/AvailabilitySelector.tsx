@@ -214,7 +214,7 @@ const AvailabilitySelector: React.FC<AvailabilitySelectorProps> = ({
   return (
     <form onSubmit={handleSubmit} className="space-y-6">
       <div>
-        <h3 className="mb-4 text-sm font-semibold text-cosmic-200">
+        <h3 className="mb-4 text-sm font-semibold text-[#dfd9ff]">
           Selectează data și ora disponibilă
         </h3>
 
@@ -306,12 +306,12 @@ const AvailabilitySelector: React.FC<AvailabilitySelectorProps> = ({
           <div className="min-w-0 p-4 border rounded-xl bg-white/5 border-white/10">
             {selectedDate ? (
               <>
-                <p className="mb-4 text-sm font-semibold text-cosmic-200">
+                <p className="mb-4 text-sm font-semibold text-[#dfd9ff]">
                   Orar disponibil pentru{" "}
                   {selectedDate.toLocaleDateString("ro-RO")}
                 </p>
                 {isLoading ? (
-                  <p className="text-sm text-cosmic-400">Se încarcă...</p>
+                  <p className="text-sm text-champagne-400">Se încarcă...</p>
                 ) : slotsForSelectedDate.length > 0 ? (
                   <div className="grid grid-cols-2 gap-3 max-h-[min(320px,50vh)] overflow-y-auto pr-1">
                     {slotsForSelectedDate.map((slot, idx) => (
@@ -322,7 +322,7 @@ const AvailabilitySelector: React.FC<AvailabilitySelectorProps> = ({
                         className={`p-3 rounded-lg text-sm font-medium transition-all ${
                           selectedSlot?.time === slot.time
                             ? "bg-cosmic-600 text-white ring-2 ring-cosmic-500"
-                            : "bg-white/5 text-cosmic-200 hover:bg-white/10"
+                            : "bg-white/5 text-[#dfd9ff] hover:bg-white/10"
                         }`}
                       >
                         {new Date(slot.time).toLocaleTimeString("ro-RO", {
@@ -333,14 +333,14 @@ const AvailabilitySelector: React.FC<AvailabilitySelectorProps> = ({
                     ))}
                   </div>
                 ) : (
-                  <p className="text-sm text-cosmic-400">
+                  <p className="text-sm text-champagne-400">
                     Nu sunt sloturi disponibile în această dată. Te rog alege
                     altă dată.
                   </p>
                 )}
               </>
             ) : (
-              <p className="text-sm text-cosmic-400">
+              <p className="text-sm text-champagne-400">
                 Selectează o dată pentru a vedea orarul disponibil
               </p>
             )}
@@ -352,7 +352,7 @@ const AvailabilitySelector: React.FC<AvailabilitySelectorProps> = ({
 
       {selectedSlot && (
         <div className="p-4 border rounded-xl bg-cosmic-600/20 border-cosmic-600/50">
-          <p className="text-sm text-cosmic-200">
+          <p className="text-sm text-[#dfd9ff]">
             <span className="font-semibold">Slot selectat:</span>{" "}
             {new Date(selectedSlot.time).toLocaleDateString("ro-RO")} ora{" "}
             {new Date(selectedSlot.time).toLocaleTimeString("ro-RO", {
@@ -367,7 +367,7 @@ const AvailabilitySelector: React.FC<AvailabilitySelectorProps> = ({
         <button
           type="button"
           onClick={onBack}
-          className="flex-1 px-6 py-3 transition-colors border cursor-pointer rounded-xl bg-white/5 text-cosmic-200 hover:bg-white/10 border-white/10"
+          className="flex-1 px-6 py-3 transition-colors border cursor-pointer rounded-xl bg-white/5 text-[#dfd9ff] hover:bg-white/10 border-white/10"
         >
           Pasul anterior
         </button>

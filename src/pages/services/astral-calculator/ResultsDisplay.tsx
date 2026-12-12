@@ -65,17 +65,17 @@ const ResultsDisplay: React.FC<{
   return (
     <div className="w-full text-center">
       <div className="mb-6">
-        <h3 className="mb-2 text-2xl font-bold text-cosmic-100">
+        <h3 className="mb-2 text-2xl font-bold text-[#dfd9ff]">
           {userInfo.name}
         </h3>
-        <p className="text-lg text-cosmic-300">
+        <p className="text-lg text-[#dfd9ff]">
           {formatDate(userInfo.birthDate)} la {formatTime(userInfo.birthHour)}
         </p>
-        <p className="mb-4 text-lg text-cosmic-300">{userInfo.location}</p>
+        <p className="mb-4 text-lg text-[#dfd9ff]">{userInfo.location}</p>
       </div>
 
       <div className="border rounded-xl bg-white/5 border-white/10">
-        <h4 className="p-4 pb-0 mb-4 text-xl font-semibold text-cosmic-100">
+        <h4 className="p-4 pb-0 mb-4 text-xl font-semibold text-[#dfd9ff]">
           Pozițiile astrelor
         </h4>
 
@@ -84,8 +84,8 @@ const ResultsDisplay: React.FC<{
             type="button"
             className={`flex-1 py-2 text-sm sm:text-base font-medium ${
               activeTab === 1
-                ? "text-cosmic-100 border-b-2 border-cosmic-500"
-                : "text-cosmic-400 hover:text-cosmic-300"
+                ? "text-[#dfd9ff] border-b-2 border-champagne-500"
+                : "text-champagne-400 hover:text-[#dfd9ff]"
             }`}
             onClick={() => setActiveTab(1)}
           >
@@ -95,8 +95,8 @@ const ResultsDisplay: React.FC<{
             type="button"
             className={`flex-1 py-2 text-sm sm:text-base font-medium ${
               activeTab === 2
-                ? "text-cosmic-100 border-b-2 border-cosmic-500"
-                : "text-cosmic-400 hover:text-cosmic-300"
+                ? "text-[#dfd9ff] border-b-2 border-champagne-500"
+                : "text-champagne-400 hover:text-[#dfd9ff]"
             }`}
             onClick={() => setActiveTab(2)}
           >
@@ -106,8 +106,8 @@ const ResultsDisplay: React.FC<{
             type="button"
             className={`flex-1 py-2 text-sm sm:text-base font-medium ${
               activeTab === 3
-                ? "text-cosmic-100 border-b-2 border-cosmic-500"
-                : "text-cosmic-400 hover:text-cosmic-300"
+                ? "text-[#dfd9ff] border-b-2 border-champagne-500"
+                : "text-champagne-400 hover:text-[#dfd9ff]"
             }`}
             onClick={() => setActiveTab(3)}
           >
@@ -118,21 +118,21 @@ const ResultsDisplay: React.FC<{
           <table className="w-full text-left border-collapse">
             <thead>
               <tr className="bg-white/5">
-                <th className="p-2 text-sm font-medium sm:p-3 text-cosmic-300 sm:text-base">
+                <th className="p-2 text-sm font-medium sm:p-3 text-[#dfd9ff] sm:text-base">
                   Nume
                 </th>
-                <th className="p-2 text-sm font-medium sm:p-3 text-cosmic-300 sm:text-base">
+                <th className="p-2 text-sm font-medium sm:p-3 text-[#dfd9ff] sm:text-base">
                   Semn
                 </th>
-                <th className="p-2 text-sm font-medium sm:p-3 text-cosmic-300 sm:text-base">
+                <th className="p-2 text-sm font-medium sm:p-3 text-[#dfd9ff] sm:text-base">
                   Poziție
                 </th>
                 {activeTab !== 2 && (
                   <>
-                    <th className="p-2 text-sm font-medium sm:p-3 text-cosmic-300 sm:text-base">
+                    <th className="p-2 text-sm font-medium sm:p-3 text-[#dfd9ff] sm:text-base">
                       Casa
                     </th>
-                    <th className="p-2 text-sm font-medium sm:p-3 text-cosmic-300 sm:text-base">
+                    <th className="p-2 text-sm font-medium sm:p-3 text-[#dfd9ff] sm:text-base">
                       Retrograd
                     </th>
                   </>
@@ -142,7 +142,7 @@ const ResultsDisplay: React.FC<{
             <tbody>
               {displayedData.map((info: AstralElement, index: number) => (
                 <tr key={index} className="border-b border-white/5">
-                  <td className="p-2 text-sm whitespace-normal sm:p-3 text-cosmic-200 sm:text-base">
+                  <td className="p-2 text-sm whitespace-normal sm:p-3 text-[#dfd9ff] sm:text-base">
                     {activeTab === 2 ? (
                       info.name
                     ) : (
@@ -154,19 +154,19 @@ const ResultsDisplay: React.FC<{
                       </>
                     )}
                   </td>
-                  <td className="p-2 text-sm whitespace-normal sm:p-3 text-cosmic-200 sm:text-base">
+                  <td className="p-2 text-sm whitespace-normal sm:p-3 text-[#dfd9ff] sm:text-base">
                     <span className="mr-2 font-semibold">{info.emoji}</span>
                     {info.sign}
                   </td>
-                  <td className="p-2 text-sm whitespace-normal sm:p-3 text-cosmic-200 sm:text-base">
+                  <td className="p-2 text-sm whitespace-normal sm:p-3 text-[#dfd9ff] sm:text-base">
                     {formatDegreesMinutes(info.position)}
                   </td>
                   {activeTab !== 2 && (
                     <>
-                      <td className="p-2 text-sm whitespace-normal sm:p-3 text-cosmic-200 sm:text-base">
+                      <td className="p-2 text-sm whitespace-normal sm:p-3 text-[#dfd9ff] sm:text-base">
                         {info.house}
                       </td>
-                      <td className="p-2 text-sm whitespace-normal sm:p-3 text-cosmic-200 sm:text-base">
+                      <td className="p-2 text-sm whitespace-normal sm:p-3 text-[#dfd9ff] sm:text-base">
                         {info.retrograde ? "✓" : ""}
                       </td>
                     </>
@@ -180,7 +180,7 @@ const ResultsDisplay: React.FC<{
           <button
             onClick={handleDownloadPDF}
             disabled={isGeneratingPDF}
-            className="flex items-center justify-center w-full gap-2 px-6 py-3 font-semibold transition-all duration-300 cursor-pointer bg-linear-to-r rounded-xl from-gold-600 to-gold-500 hover:from-gold-500 hover:to-gold-400 text-midnight-950 shadow-glow-gold disabled:opacity-50 disabled:cursor-not-allowed"
+            className="flex items-center justify-center w-full gap-2 px-6 py-3 font-semibold transition-all duration-300 cursor-pointer bg-linear-to-r rounded-xl from-champagne-600 to-champagne-500 hover:from-champagne-500 hover:to-champagne-400 text-[#070614] shadow-glow-gold disabled:opacity-50 disabled:cursor-not-allowed"
           >
             {isGeneratingPDF ? (
               <svg

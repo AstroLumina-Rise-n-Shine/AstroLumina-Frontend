@@ -105,7 +105,7 @@ const AttendeesForm: React.FC<AttendeesFormProps> = ({
     <div>
       <form onSubmit={handleSubmit}>
         <div className="p-6 mb-6 border rounded-xl bg-white/5 border-white/10">
-          <label className="block mb-3 text-sm font-medium text-cosmic-200">
+          <label className="block mb-3 text-sm font-medium text-[#dfd9ff]">
             Număr de persoane
           </label>
           <div className="flex items-center gap-3">
@@ -134,7 +134,7 @@ const AttendeesForm: React.FC<AttendeesFormProps> = ({
               +
             </button>
           </div>
-          <p className="mt-2 text-sm text-center text-cosmic-400">
+          <p className="mt-2 text-sm text-center text-champagne-400">
             {availableSeats} locuri disponibile
           </p>
         </div>
@@ -152,11 +152,11 @@ const AttendeesForm: React.FC<AttendeesFormProps> = ({
               <div className="space-y-4">
                 {/* Full Name - REQUIRED */}
                 <div>
-                  <label className="block mb-2 text-sm text-cosmic-300">
+                  <label className="block mb-2 text-sm text-[#dfd9ff]">
                     Nume complet <span className="text-red-400">*</span>
                   </label>
                   <div className="relative">
-                    <User className="absolute w-5 h-5 -translate-y-1/2 left-3 top-1/2 text-cosmic-400" />
+                    <User className="absolute w-5 h-5 -translate-y-1/2 left-3 top-1/2 text-champagne-400" />
                     <input
                       type="text"
                       value={holder.fullName}
@@ -164,7 +164,7 @@ const AttendeesForm: React.FC<AttendeesFormProps> = ({
                         updateHolder(index, "fullName", e.target.value)
                       }
                       placeholder="Nume Prenume"
-                      className="w-full py-3 pl-10 pr-4 text-white border rounded-lg bg-white/10 border-white/10 placeholder-cosmic-400 focus:outline-hidden focus:border-cosmic-500"
+                      className="w-full py-3 pl-10 pr-4 text-white border rounded-lg bg-white/10 border-white/10 placeholder-cosmic-400 focus:outline-hidden focus:border-champagne-500"
                     />
                   </div>
                   {nameErrors[index] && (
@@ -176,11 +176,11 @@ const AttendeesForm: React.FC<AttendeesFormProps> = ({
 
                 {/* Email - OPTIONAL */}
                 <div>
-                  <label className="block mb-2 text-sm text-cosmic-300">
-                    Email <span className="text-cosmic-500">(opțional)</span>
+                  <label className="block mb-2 text-sm text-[#dfd9ff]">
+                    Email <span className="text-champagne-500">(opțional)</span>
                   </label>
                   <div className="relative">
-                    <Mail className="absolute w-5 h-5 -translate-y-1/2 left-3 top-1/2 text-cosmic-400" />
+                    <Mail className="absolute w-5 h-5 -translate-y-1/2 left-3 top-1/2 text-champagne-400" />
                     <input
                       type="email"
                       value={holder.email}
@@ -188,18 +188,18 @@ const AttendeesForm: React.FC<AttendeesFormProps> = ({
                         updateHolder(index, "email", e.target.value)
                       }
                       placeholder="email@example.com"
-                      className="w-full py-3 pl-10 pr-4 text-white border rounded-lg bg-white/10 border-white/10 placeholder-cosmic-400 focus:outline-hidden focus:border-cosmic-500"
+                      className="w-full py-3 pl-10 pr-4 text-white border rounded-lg bg-white/10 border-white/10 placeholder-cosmic-400 focus:outline-hidden focus:border-champagne-500"
                     />
                   </div>
                 </div>
 
                 {/* Phone - OPTIONAL */}
                 <div>
-                  <label className="block mb-2 text-sm text-cosmic-300">
-                    Telefon <span className="text-cosmic-500">(opțional)</span>
+                  <label className="block mb-2 text-sm text-[#dfd9ff]">
+                    Telefon <span className="text-champagne-500">(opțional)</span>
                   </label>
                   <div className="relative">
-                    <Phone className="absolute w-5 h-5 -translate-y-1/2 left-3 top-1/2 text-cosmic-400" />
+                    <Phone className="absolute w-5 h-5 -translate-y-1/2 left-3 top-1/2 text-champagne-400" />
                     <input
                       type="tel"
                       value={holder.phone}
@@ -207,7 +207,7 @@ const AttendeesForm: React.FC<AttendeesFormProps> = ({
                         updateHolder(index, "phone", e.target.value)
                       }
                       placeholder="+40 123 456 789"
-                      className="w-full py-3 pl-10 pr-4 text-white border rounded-lg bg-white/10 border-white/10 placeholder-cosmic-400 focus:outline-hidden focus:border-cosmic-500"
+                      className="w-full py-3 pl-10 pr-4 text-white border rounded-lg bg-white/10 border-white/10 placeholder-cosmic-400 focus:outline-hidden focus:border-champagne-500"
                     />
                   </div>
                 </div>
@@ -218,8 +218,8 @@ const AttendeesForm: React.FC<AttendeesFormProps> = ({
 
         <div className="p-4 mt-6 border rounded-xl bg-white/5 border-white/10">
           <div className="flex items-center justify-between">
-            <span className="text-cosmic-200">Total de plată:</span>
-            <span className="text-xl font-bold text-gold-400">
+            <span className="text-[#dfd9ff]">Total de plată:</span>
+            <span className="text-xl font-bold text-champagne-400">
               {totalPrice} €
             </span>
           </div>
@@ -229,7 +229,7 @@ const AttendeesForm: React.FC<AttendeesFormProps> = ({
           <button
             type="button"
             onClick={onBack}
-            className="px-6 py-4 font-semibold transition-colors border cursor-pointer rounded-xl bg-white/5 text-cosmic-200 hover:bg-white/10 border-white/10"
+            className="px-6 py-4 font-semibold transition-colors border cursor-pointer rounded-xl bg-white/5 text-[#dfd9ff] hover:bg-white/10 border-white/10"
           >
             Înapoi
           </button>

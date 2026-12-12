@@ -13,10 +13,10 @@ const MobileNavbar: React.FC<NavbarProps> = () => {
   const { mobileLinkClasses } = getNavbarStyles();
 
   const navClasses =
-    "fixed top-4 left-[50%] -translate-x-[50%] z-50 w-full max-w-[92%] transition-all duration-500 ease-luxury bg-white/5 backdrop-blur-2xl border border-white/10 rounded-[2rem] shadow-cosmic";
+    "fixed top-4 left-[50%] -translate-x-[50%] z-50 w-full max-w-[92%] transition-all duration-500 ease-luxury bg-[#0d0d26]/80 backdrop-blur-2xl border border-[rgba(212,175,55,0.18)] rounded-[2rem] shadow-[0_12px_40px_rgba(3,2,12,0.65)]";
   const buttonClasses =
-    "inline-flex items-center justify-center p-2 rounded-xl text-cosmic-200 hover:text-white hover:bg-white/10 transition-all cursor-pointer";
-  const mobileMenuClasses = `${isOpen ? "animate-slide-down" : "hidden"} md:hidden bg-white/5 backdrop-blur-xl border-t border-white/10 rounded-b-[2rem] py-2`;
+    "inline-flex items-center justify-center p-2 rounded-xl text-[#dfd9ff] hover:text-white hover:bg-[#141238]/50 transition-all cursor-pointer";
+  const mobileMenuClasses = `${isOpen ? "animate-slide-down" : "hidden"} md:hidden bg-[#0d0d26]/80 backdrop-blur-xl border-t border-[rgba(212,175,55,0.18)] rounded-b-[2rem] py-2`;
 
   useEffect(() => {
     const handleResize = () => {

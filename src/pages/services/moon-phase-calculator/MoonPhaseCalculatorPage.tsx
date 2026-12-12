@@ -67,12 +67,12 @@ const MoonPhaseCalculatorPage = () => {
     if (selectionMode === "none") {
       return (
         <div className="space-y-5">
-          <p className="mb-8 text-lg text-center text-cosmic-200/70">
+          <p className="mb-8 text-lg text-center text-[#dfd9ff]/70">
             Alegeți modalitatea de calcul a fazei Lunare
           </p>
           <button
             type="button"
-            className="flex items-center justify-center w-full gap-3 px-8 py-5 font-semibold text-white bg-linear-to-r rounded-xl luxury-button from-cosmic-600 via-cosmic-500 to-cosmic-600 hover:from-cosmic-500 hover:to-cosmic-500 shadow-luxury-purple"
+            className="flex items-center justify-center w-full gap-3 px-8 py-5 font-semibold text-white bg-linear-to-r rounded-xl from-champagne-600 via-champagne-500 to-champagne-600 hover:from-champagne-500 hover:to-champagne-500 shadow-glow-gold text-[#070614]"
             onClick={() => setSelectionMode("specific-date")}
           >
             <svg
@@ -92,7 +92,7 @@ const MoonPhaseCalculatorPage = () => {
           </button>
           <button
             type="button"
-            className="flex items-center justify-center w-full gap-3 px-8 py-5 font-semibold text-white bg-linear-to-r rounded-xl luxury-button from-gold-600 via-gold-500 to-gold-600 hover:from-gold-500 hover:to-gold-500 shadow-luxury-gold"
+            className="flex items-center justify-center w-full gap-3 px-8 py-5 font-semibold text-white bg-linear-to-r rounded-xl from-champagne-600 via-champagne-500 to-champagne-600 hover:from-champagne-500 hover:to-champagne-500 shadow-glow-gold text-[#070614]"
             onClick={handleCurrentDate}
           >
             <svg
@@ -118,7 +118,7 @@ const MoonPhaseCalculatorPage = () => {
   };
 
   return (
-    <div className="min-h-screen text-white bg-midnight-950">
+    <div className="min-h-screen text-white bg-[#070614]">
       <Navbar isScrolled={true} />
 
       <div className="relative pt-24 pb-16">
@@ -127,23 +127,23 @@ const MoonPhaseCalculatorPage = () => {
         <div className="container relative z-10 px-6 mx-auto">
           <div className="mx-auto max-w-7xl">
             <div className="mb-8 text-center">
-              <h1 className="text-4xl font-bold text-transparent bg-clip-text bg-linear-to-r font-display from-cosmic-300 to-gold-400">
+              <h1 className="text-4xl font-bold text-transparent bg-clip-text bg-linear-to-r font-display from-champagne-300 to-champagne-500">
                 Calculatorul Fazei Lunare
               </h1>
-              <p className="max-w-2xl mx-auto mt-4 text-cosmic-300">
+              <p className="max-w-2xl mx-auto mt-4 text-[#dfd9ff]">
                 Descoperă influența fazelor Lunare asupra vieții tale și profită
                 de energia fiecărei Luni
               </p>
             </div>
 
-            <div className="overflow-hidden glass-card">
+            <div className="overflow-hidden celestial-card">
               <div className="flex flex-col md:flex-row">
                 {/* Left Panel */}
                 <div className="flex flex-col justify-center p-10 bg-linear-to-br to-transparent from-cosmic-900/40 via-cosmic-800/20 md:w-1/2">
                   <h2 className="mb-6 text-3xl font-bold text-white font-display">
                     Calculatorul Fazelor Lunare
                   </h2>
-                  <div className="space-y-4 leading-relaxed text-cosmic-200/80">
+                  <div className="space-y-4 leading-relaxed text-[#dfd9ff]/80">
                     <p>
                       Descoperă faza Lunii pentru orice dată și locație sau vezi
                       cum arată Luna în acest moment. Acest astru are o

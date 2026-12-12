@@ -50,3 +50,7 @@ AGENTS.md
 
 test-results/
 playwright-report/
+
+# Design tooling (local state)
+.impeccable/
+.opencode/

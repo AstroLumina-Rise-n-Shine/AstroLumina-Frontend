@@ -26,23 +26,23 @@ export const NavbarLinks: React.FC<{ linkClasses: string }> = ({
     <>
       {/* <Link to="/servicii" className={linkClasses}>
         <span className="relative z-10">Servicii</span>
-        <span className="absolute inset-0 transition-opacity opacity-0 bg-linear-to-r from-cosmic-500/20 to-gold-500/20 group-hover:opacity-100 duration-400"></span>
+        <span className="absolute inset-0 transition-opacity opacity-0 bg-linear-to-r from-champagne-500/15 to-cosmic-500/15 group-hover:opacity-100 duration-300"></span>
       </Link>
       <Link to="/produse" className={linkClasses}>
         <span className="relative z-10">Produse</span>
-        <span className="absolute inset-0 transition-opacity opacity-0 bg-linear-to-r from-cosmic-500/20 to-gold-500/20 group-hover:opacity-100 duration-400"></span>
+        <span className="absolute inset-0 transition-opacity opacity-0 bg-linear-to-r from-champagne-500/15 to-cosmic-500/15 group-hover:opacity-100 duration-300"></span>
       </Link>
       <Link to="/evenimente" className={linkClasses}>
         <span className="relative z-10">Evenimente</span>
-        <span className="absolute inset-0 transition-opacity opacity-0 bg-linear-to-r from-cosmic-500/20 to-gold-500/20 group-hover:opacity-100 duration-400"></span>
+        <span className="absolute inset-0 transition-opacity opacity-0 bg-linear-to-r from-champagne-500/15 to-cosmic-500/15 group-hover:opacity-100 duration-300"></span>
       </Link>
       <Link to="/despre-mine" className={linkClasses}>
         <span className="relative z-10">Despre mine</span>
-        <span className="absolute inset-0 transition-opacity opacity-0 bg-linear-to-r from-cosmic-500/20 to-gold-500/20 group-hover:opacity-100 duration-400"></span>
+        <span className="absolute inset-0 transition-opacity opacity-0 bg-linear-to-r from-champagne-500/15 to-cosmic-500/15 group-hover:opacity-100 duration-300"></span>
       </Link>
       <Link to="/contact" className={linkClasses}>
         <span className="relative z-10">Contact</span>
-        <span className="absolute inset-0 transition-opacity opacity-0 bg-linear-to-r from-cosmic-500/20 to-gold-500/20 group-hover:opacity-100 duration-400"></span>
+        <span className="absolute inset-0 transition-opacity opacity-0 bg-linear-to-r from-champagne-500/15 to-cosmic-500/15 group-hover:opacity-100 duration-300"></span>
       </Link> */}
     </>
   );
