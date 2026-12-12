@@ -25,14 +25,14 @@ const LunarResultsDisplay: React.FC<{
   return (
     <div className="w-full text-center">
       <div className="mb-6">
-        <p className="mb-1 text-lg text-cosmic-300">{userInfo.location}</p>
-        <p className="text-lg text-cosmic-300">
+        <p className="mb-1 text-lg text-[#dfd9ff]">{userInfo.location}</p>
+        <p className="text-lg text-[#dfd9ff]">
           {formatDateFromDatestamp(result.datestamp)}
         </p>
       </div>
 
       <div className="mb-4 border rounded-xl bg-white/5 border-white/10">
-        <h4 className="p-4 pb-0 mb-4 text-xl font-semibold text-cosmic-100">
+        <h4 className="p-4 pb-0 mb-4 text-xl font-semibold text-[#dfd9ff]">
           🌙 Faza Lunară
         </h4>
 
@@ -41,25 +41,25 @@ const LunarResultsDisplay: React.FC<{
             <div className="mb-4 text-8xl filter drop-shadow-lg">
               {result.moon.emoji}
             </div>
-            <h3 className="mb-1 text-2xl font-bold text-cosmic-100">
+            <h3 className="mb-1 text-2xl font-bold text-[#dfd9ff]">
               {result.moon.phase_name}
             </h3>
           </div>
 
           <div className="grid grid-cols-2 gap-4 text-left">
             <div className="p-3 rounded-lg bg-white/5">
-              <p className="mb-1 text-xs tracking-wide uppercase text-cosmic-400">
+              <p className="mb-1 text-xs tracking-wide uppercase text-champagne-400">
                 Semn Zodiacal
               </p>
-              <p className="font-semibold text-cosmic-100">
+              <p className="font-semibold text-[#dfd9ff]">
                 {result.moon.zodiac.moon_sign}
               </p>
             </div>
             <div className="p-3 rounded-lg bg-white/5">
-              <p className="mb-1 text-xs tracking-wide uppercase text-cosmic-400">
+              <p className="mb-1 text-xs tracking-wide uppercase text-champagne-400">
                 Iluminare
               </p>
-              <p className="font-semibold capitalize text-cosmic-100">
+              <p className="font-semibold capitalize text-[#dfd9ff]">
                 {result.moon.illumination}
               </p>
             </div>
@@ -68,43 +68,43 @@ const LunarResultsDisplay: React.FC<{
       </div>
 
       <div className="mb-4 border rounded-xl bg-white/5 border-white/10">
-        <h4 className="p-4 pb-0 mb-4 text-xl font-semibold text-cosmic-100">
+        <h4 className="p-4 pb-0 mb-4 text-xl font-semibold text-[#dfd9ff]">
           ☀️ Soare
         </h4>
 
         <div className="p-4 pt-0">
           <div className="grid grid-cols-2 gap-4 text-left">
             <div className="p-3 rounded-lg bg-white/5">
-              <p className="mb-1 text-xs tracking-wide uppercase text-cosmic-400">
+              <p className="mb-1 text-xs tracking-wide uppercase text-champagne-400">
                 Răsărit
               </p>
-              <p className="text-lg font-semibold text-cosmic-100">
+              <p className="text-lg font-semibold text-[#dfd9ff]">
                 {result.sun.sunrise_timestamp}
               </p>
             </div>
             <div className="p-3 rounded-lg bg-white/5">
-              <p className="mb-1 text-xs tracking-wide uppercase text-cosmic-400">
+              <p className="mb-1 text-xs tracking-wide uppercase text-champagne-400">
                 Apus
               </p>
-              <p className="text-lg font-semibold text-cosmic-100">
+              <p className="text-lg font-semibold text-[#dfd9ff]">
                 {result.sun.sunset_timestamp}
               </p>
             </div>
             <div className="col-span-2 p-3 rounded-lg bg-white/5">
-              <p className="mb-1 text-xs tracking-wide uppercase text-cosmic-400">
+              <p className="mb-1 text-xs tracking-wide uppercase text-champagne-400">
                 Semn Zodiacal
               </p>
-              <p className="font-semibold text-cosmic-100">
+              <p className="font-semibold text-[#dfd9ff]">
                 {result.moon.zodiac.sun_sign}
               </p>
             </div>
           </div>
 
           <div className="p-3 mt-4 rounded-lg bg-white/5">
-            <p className="mb-1 text-xs tracking-wide uppercase text-cosmic-400">
+            <p className="mb-1 text-xs tracking-wide uppercase text-champagne-400">
               Durata Zilei
             </p>
-            <p className="font-semibold text-cosmic-100">
+            <p className="font-semibold text-[#dfd9ff]">
               {result.sun.day_length}
             </p>
           </div>
@@ -112,17 +112,17 @@ const LunarResultsDisplay: React.FC<{
       </div>
 
       <div className="border rounded-xl bg-white/5 border-white/10">
-        <h4 className="p-4 pb-0 mb-4 text-xl font-semibold text-cosmic-100">
+        <h4 className="p-4 pb-0 mb-4 text-xl font-semibold text-[#dfd9ff]">
           🔮 Fazele Lunii
         </h4>
 
         <div className="p-4 pt-0">
           <div className="grid grid-cols-2 gap-3 text-left">
             <div className="col-span-2 p-3 rounded-lg bg-white/5">
-              <p className="mb-1 text-xs tracking-wide uppercase text-cosmic-400">
+              <p className="mb-1 text-xs tracking-wide uppercase text-champagne-400">
                 🌑 Ultima Lună Nouă
               </p>
-              <p className="text-sm text-cosmic-100">
+              <p className="text-sm text-[#dfd9ff]">
                 {result.moon.detailed?.upcoming_phases?.full_moon?.last
                   ?.datestamp !== null
                   ? formatDateFromDatestamp(
@@ -133,10 +133,10 @@ const LunarResultsDisplay: React.FC<{
               </p>
             </div>
             <div className="col-span-2 p-3 rounded-lg bg-white/5">
-              <p className="mb-1 text-xs tracking-wide uppercase text-cosmic-400">
+              <p className="mb-1 text-xs tracking-wide uppercase text-champagne-400">
                 🌑 Următoarea Lună Nouă
               </p>
-              <p className="text-sm text-cosmic-100">
+              <p className="text-sm text-[#dfd9ff]">
                 {result.moon.detailed?.upcoming_phases?.new_moon?.next
                   ?.datestamp !== null
                   ? formatDateFromDatestamp(
@@ -147,10 +147,10 @@ const LunarResultsDisplay: React.FC<{
               </p>
             </div>
             <div className="col-span-2 p-3 rounded-lg bg-white/5">
-              <p className="mb-1 text-xs tracking-wide uppercase text-cosmic-400">
+              <p className="mb-1 text-xs tracking-wide uppercase text-champagne-400">
                 🌕 Ultima Lună Plină
               </p>
-              <p className="text-sm text-cosmic-100">
+              <p className="text-sm text-[#dfd9ff]">
                 {result.moon.detailed?.upcoming_phases?.new_moon?.last
                   ?.datestamp !== null
                   ? formatDateFromDatestamp(
@@ -161,10 +161,10 @@ const LunarResultsDisplay: React.FC<{
               </p>
             </div>
             <div className="col-span-2 p-3 rounded-lg bg-white/5">
-              <p className="mb-1 text-xs tracking-wide uppercase text-cosmic-400">
+              <p className="mb-1 text-xs tracking-wide uppercase text-champagne-400">
                 🌕 Următoarea Lună Plină
               </p>
-              <p className="text-sm text-cosmic-100">
+              <p className="text-sm text-[#dfd9ff]">
                 {result.moon.detailed?.upcoming_phases?.full_moon?.next
                   ?.datestamp !== null
                   ? formatDateFromDatestamp(
