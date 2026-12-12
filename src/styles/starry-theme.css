@@ -712,9 +712,9 @@ layer(base);
   background: linear-gradient(
     90deg,
     transparent,
-    rgba(168, 85, 247, 0.5) 20%,
-    rgba(234, 179, 8, 0.5) 50%,
-    rgba(168, 85, 247, 0.5) 80%,
+    rgba(212, 175, 55, 0.4) 20%,
+    rgba(212, 175, 55, 0.6) 50%,
+    rgba(212, 175, 55, 0.4) 80%,
     transparent
   );
 }
@@ -731,11 +731,11 @@ layer(base);
 }
 
 .cosmic-orb-purple {
-  background: radial-gradient(circle, #7c3aed, transparent);
+  background: radial-gradient(circle, rgba(124, 58, 237, 0.5), transparent);
 }
 
 .cosmic-orb-gold {
-  background: radial-gradient(circle, #ca8a04, transparent);
+  background: radial-gradient(circle, rgba(212, 175, 55, 0.4), transparent);
 }
 
 /* ═══════════════════════════════════════════════════════════════

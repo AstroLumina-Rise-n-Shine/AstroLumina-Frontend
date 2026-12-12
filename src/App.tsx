@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import Navbar from "@/components/navbar/Navbar";
 import Footer from "@/components/Footer";
+import StarfieldBackground from "@/components/animations/StarfieldBackground";
 
 import { useLoading } from "@/hooks/useLoading";
 import { CONSTELLATION_EVENTS } from "@/data/events";
@@ -142,7 +143,8 @@ function App() {
   ];
 
   return (
-    <div className="min-h-screen text-white bg-midnight-950">
+    <div className="relative min-h-screen bg-[#070614] text-[#dfd9ff] selection:bg-champagne-500/30 selection:text-white">
+      <StarfieldBackground />
       <Navbar isScrolled={isScrolled} />
 
       <main className="relative">
@@ -172,13 +174,13 @@ function App() {
                 className="mb-8 text-4xl font-bold leading-tight font-display md:text-6xl lg:text-7xl animate-fade-in-up"
                 style={{ animationDelay: "0.15s" }}
               >
-                <span className="text-transparent bg-clip-text bg-linear-to-r from-white via-cosmic-200 to-cosmic-300">
+                <span className="text-transparent bg-clip-text bg-linear-to-r from-white via-champagne-300 to-champagne-500">
                   AstroLumina
                 </span>
               </h1>
 
               <p
-                className="max-w-3xl mx-auto mb-12 text-xl leading-relaxed md:text-2xl text-cosmic-100/60 font-display animate-fade-in-up"
+                className="max-w-3xl mx-auto mb-12 text-xl leading-relaxed md:text-2xl text-[#dfd9ff]/70 font-display animate-fade-in-up"
                 style={{ animationDelay: "0.45s" }}
               >
                 Deblochează secretele propriului destin prin
@@ -210,10 +212,10 @@ function App() {
 
           <div className="container relative z-10 px-6 mx-auto">
             <div className="mb-20 text-center">
-              <h2 className="mb-6 text-4xl font-bold text-transparent bg-clip-text bg-linear-to-r from-white font-display md:text-5xl via-cosmic-100 to-cosmic-200">
+              <h2 className="mb-6 text-4xl font-bold text-transparent bg-clip-text bg-linear-to-r from-white font-display md:text-5xl via-champagne-300 to-champagne-500">
                 Servicii Astrologice
               </h2>
-              <p className="max-w-2xl mx-auto text-lg text-cosmic-300/70 font-display">
+              <p className="max-w-2xl mx-auto text-lg text-[#dfd9ff]/70 font-display">
                 Descoperă gama completă de servicii astrologice, de la analize
                 gratuite la consultații personalizate
               </p>
@@ -225,33 +227,33 @@ function App() {
                   <Link
                     key={index}
                     to={service.link}
-                    className="relative p-8 overflow-hidden cursor-pointer group glass-luxury-hover"
+                    className="relative p-8 overflow-hidden cursor-pointer group celestial-card"
                   >
-                    <div className="absolute top-0 right-0 w-32 h-32 rounded-bl-full bg-linear-to-br to-transparent from-cosmic-500/10"></div>
+                    <div className="absolute top-0 right-0 w-32 h-32 rounded-bl-full bg-linear-to-br to-transparent from-champagne-500/10"></div>
 
                     {service.badge && (
-                      <span className="absolute top-6 right-6 px-4 py-1.5 text-xs font-semibold rounded-full bg-gold-500/20 text-gold-400 border border-gold-500/30">
+                      <span className="absolute top-6 right-6 px-4 py-1.5 text-xs font-semibold rounded-full bg-champagne-500/20 text-champagne-400 border border-champagne-500/30">
                         {service.badge}
                       </span>
                     )}
                     {service.price && (
-                      <span className="absolute top-6 right-6 px-4 py-1.5 text-xs font-semibold rounded-full bg-cosmic-500/20 text-cosmic-300 border border-cosmic-500/30">
+                      <span className="absolute top-6 right-6 px-4 py-1.5 text-xs font-semibold rounded-full bg-champagne-500/20 text-[#dfd9ff] border border-champagne-500/30">
                         {service.price}
                       </span>
                     )}
 
-                    <div className="flex items-center justify-center mb-6 transition-transform duration-500 w-14 h-14 bg-linear-to-br rounded-2xl from-cosmic-500/30 to-gold-500/20 text-cosmic-400 group-hover:scale-110">
+                    <div className="flex items-center justify-center mb-6 transition-transform duration-500 w-14 h-14 bg-linear-to-br rounded-2xl from-champagne-500/25 to-champagne-500/15 text-champagne-400 group-hover:scale-110">
                       {service.icon}
                     </div>
 
-                    <h3 className="mb-3 text-2xl font-semibold text-white transition-colors font-display group-hover:text-gold-300 duration-400">
+                    <h3 className="mb-3 text-2xl font-semibold text-white transition-colors font-display group-hover:text-champagne-400 duration-400">
                       {service.title}
                     </h3>
-                    <p className="mb-6 text-base leading-relaxed text-cosmic-300/70">
+                    <p className="mb-6 text-base leading-relaxed text-[#dfd9ff]/70">
                       {service.description}
                     </p>
 
-                    <span className="text-sm font-medium luxury-link text-cosmic-400 group-hover:text-gold-300">
+                    <span className="text-sm font-medium champagne-gradient-text text-champagne-400 group-hover:text-champagne-400">
                       Află mai multe <ArrowRight className="w-4 h-4" />
                     </span>
                   </Link>
@@ -263,33 +265,33 @@ function App() {
                   <Link
                     key={index}
                     to={service.link}
-                    className="relative overflow-hidden cursor-pointer p-7 group glass-luxury-hover"
+                    className="relative overflow-hidden cursor-pointer p-7 group celestial-card"
                   >
-                    <div className="absolute top-0 right-0 w-24 h-24 rounded-bl-full bg-linear-to-bl to-transparent from-gold-500/10"></div>
+                    <div className="absolute top-0 right-0 w-24 h-24 rounded-bl-full bg-linear-to-bl to-transparent from-champagne-500/10"></div>
 
                     {service.badge && (
-                      <span className="absolute px-3 py-1 text-xs font-semibold border rounded-full top-5 right-5 bg-gold-500/20 text-gold-400 border-gold-500/30">
+                      <span className="absolute px-3 py-1 text-xs font-semibold border rounded-full top-5 right-5 bg-champagne-500/20 text-champagne-400 border-champagne-500/30">
                         {service.badge}
                       </span>
                     )}
                     {service.price && (
-                      <span className="absolute px-3 py-1 text-xs font-semibold border rounded-full top-5 right-5 bg-cosmic-500/20 text-cosmic-300 border-cosmic-500/30">
+                      <span className="absolute px-3 py-1 text-xs font-semibold border rounded-full top-5 right-5 bg-champagne-500/20 text-[#dfd9ff] border-champagne-500/30">
                         {service.price}
                       </span>
                     )}
 
-                    <div className="flex items-center justify-center w-12 h-12 mb-5 transition-all rounded-xl bg-cosmic-500/20 text-cosmic-400 group-hover:scale-110 group-hover:bg-cosmic-500/30 duration-400">
+                    <div className="flex items-center justify-center w-12 h-12 mb-5 transition-all rounded-xl bg-champagne-500/20 text-champagne-400 group-hover:scale-110 group-hover:bg-champagne-500/30 duration-400">
                       {service.icon}
                     </div>
 
-                    <h3 className="mb-2 text-xl font-semibold text-white transition-colors font-display group-hover:text-gold-300 duration-400">
+                    <h3 className="mb-2 text-xl font-semibold text-white transition-colors font-display group-hover:text-champagne-400 duration-400">
                       {service.title}
                     </h3>
-                    <p className="mb-5 text-sm leading-relaxed text-cosmic-300/70">
+                    <p className="mb-5 text-sm leading-relaxed text-[#dfd9ff]/70">
                       {service.description}
                     </p>
 
-                    <span className="text-sm font-medium luxury-link text-cosmic-400 group-hover:text-gold-300">
+                    <span className="text-sm font-medium champagne-gradient-text text-champagne-400 group-hover:text-champagne-400">
                       Descoperă <ArrowRight className="w-3.5 h-3.5" />
                     </span>
                   </Link>
@@ -319,7 +321,7 @@ function App() {
               <h2 className="mb-4 text-4xl font-bold text-white font-display md:text-5xl">
                 Produse
               </h2>
-              <p className="max-w-xl mx-auto text-lg text-cosmic-300/70 font-display">
+              <p className="max-w-xl mx-auto text-lg text-[#dfd9ff]/70 font-display">
                 Ghiduri și rapoarte pentru auto-cunoaștere prin astrologie
               </p>
             </div>
@@ -329,32 +331,32 @@ function App() {
                 <Link
                   key={index}
                   to={product.link}
-                  className="relative p-8 overflow-hidden cursor-pointer group glass-luxury-hover"
+                  className="relative p-8 overflow-hidden cursor-pointer group celestial-card"
                 >
-                  <div className="absolute top-0 right-0 rounded-bl-full w-28 h-28 bg-linear-to-bl to-transparent from-gold-500/10"></div>
+                  <div className="absolute top-0 right-0 rounded-bl-full w-28 h-28 bg-linear-to-bl to-transparent from-champagne-500/10"></div>
 
                   {product.badge ? (
-                    <span className="absolute top-6 right-6 px-4 py-1.5 text-xs font-semibold rounded-full bg-gold-500/20 text-gold-400 border border-gold-500/30">
+                    <span className="absolute top-6 right-6 px-4 py-1.5 text-xs font-semibold rounded-full bg-champagne-500/20 text-champagne-400 border border-champagne-500/30">
                       {product.badge}
                     </span>
                   ) : (
-                    <span className="absolute top-6 right-6 px-4 py-1.5 text-xs font-semibold rounded-full bg-cosmic-500/20 text-cosmic-300 border border-cosmic-500/30">
+                    <span className="absolute top-6 right-6 px-4 py-1.5 text-xs font-semibold rounded-full bg-champagne-500/20 text-[#dfd9ff] border border-champagne-500/30">
                       {product.price}
                     </span>
                   )}
 
-                  <div className="flex items-center justify-center mb-6 transition-all duration-500 w-14 h-14 rounded-2xl bg-cosmic-500/20 text-cosmic-400 group-hover:scale-110 group-hover:bg-cosmic-500/30">
+                  <div className="flex items-center justify-center mb-6 transition-all duration-500 w-14 h-14 rounded-2xl bg-champagne-500/20 text-champagne-400 group-hover:scale-110 group-hover:bg-champagne-500/30">
                     <Package className="w-6 h-6" />
                   </div>
 
-                  <h3 className="mb-3 text-xl font-semibold text-white transition-colors font-display group-hover:text-gold-300 duration-400">
+                  <h3 className="mb-3 text-xl font-semibold text-white transition-colors font-display group-hover:text-champagne-400 duration-400">
                     {product.title}
                   </h3>
-                  <p className="mb-6 text-base leading-relaxed text-cosmic-300/70">
+                  <p className="mb-6 text-base leading-relaxed text-[#dfd9ff]/70">
                     {product.description}
                   </p>
 
-                  <span className="text-sm font-medium luxury-link text-cosmic-400 group-hover:text-gold-300">
+                  <span className="text-sm font-medium champagne-gradient-text text-champagne-400 group-hover:text-champagne-400">
                     Vezi produsul <ArrowRight className="w-4 h-4" />
                   </span>
                 </Link>
@@ -384,7 +386,7 @@ function App() {
               <h2 className="mb-4 text-4xl font-bold text-white font-display md:text-5xl">
                 Evenimente
               </h2>
-              <p className="max-w-xl mx-auto text-lg text-cosmic-300/70 font-display">
+              <p className="max-w-xl mx-auto text-lg text-[#dfd9ff]/70 font-display">
                 Workshopuri și sesiuni de grup pentru explorarea energiilor
                 cosmice
               </p>
@@ -400,25 +402,25 @@ function App() {
                   <Link
                     key={index}
                     to={`/evenimente/rezervare/${event.id}`}
-                    className="relative p-8 overflow-hidden cursor-pointer group glass-luxury-hover"
+                    className="relative p-8 overflow-hidden cursor-pointer group celestial-card"
                   >
-                    <div className="absolute top-0 right-0 rounded-bl-full w-28 h-28 bg-linear-to-bl to-transparent from-cosmic-500/10"></div>
+                    <div className="absolute top-0 right-0 rounded-bl-full w-28 h-28 bg-linear-to-bl to-transparent from-champagne-500/10"></div>
 
-                    <span className="absolute top-6 right-6 px-4 py-1.5 text-xs font-semibold rounded-full bg-cosmic-500/20 text-cosmic-300 border border-cosmic-500/30">
+                    <span className="absolute top-6 right-6 px-4 py-1.5 text-xs font-semibold rounded-full bg-champagne-500/20 text-[#dfd9ff] border border-champagne-500/30">
                       {event.price} €
                     </span>
 
-                    <div className="flex items-center justify-center mb-6 transition-all duration-500 w-14 h-14 rounded-2xl bg-cosmic-500/20 text-cosmic-400 group-hover:scale-110 group-hover:bg-cosmic-500/30">
+                    <div className="flex items-center justify-center mb-6 transition-all duration-500 w-14 h-14 rounded-2xl bg-champagne-500/20 text-champagne-400 group-hover:scale-110 group-hover:bg-champagne-500/30">
                       <Calendar className="w-6 h-6" />
                     </div>
 
-                    <h3 className="mb-4 text-xl font-semibold text-white transition-colors font-display group-hover:text-gold-300 duration-400">
+                    <h3 className="mb-4 text-xl font-semibold text-white transition-colors font-display group-hover:text-champagne-400 duration-400">
                       {event.title}
                     </h3>
 
-                    <div className="flex flex-wrap gap-5 mb-6 text-sm text-cosmic-300/70">
+                    <div className="flex flex-wrap gap-5 mb-6 text-sm text-[#dfd9ff]/70">
                       <div className="flex items-center gap-2">
-                        <Calendar className="w-4 h-4 text-gold-400" />
+                        <Calendar className="w-4 h-4 text-champagne-400" />
                         <span>
                           {event.date.toLocaleDateString("ro-RO", {
                             day: "numeric",
@@ -428,12 +430,12 @@ function App() {
                         </span>
                       </div>
                       <div className="flex items-center gap-2">
-                        <Users className="w-4 h-4 text-gold-400" />
+                        <Users className="w-4 h-4 text-champagne-400" />
                         <span>{event.location}</span>
                       </div>
                     </div>
 
-                    <span className="text-sm font-medium luxury-link text-cosmic-400 group-hover:text-gold-300">
+                    <span className="text-sm font-medium champagne-gradient-text text-champagne-400 group-hover:text-champagne-400">
                       Rezervă <ArrowRight className="w-4 h-4" />
                     </span>
                   </Link>
@@ -463,7 +465,7 @@ function App() {
               <h2 className="mb-5 text-4xl font-bold text-white font-display md:text-5xl">
                 De ce AstroLumina?
               </h2>
-              <p className="max-w-2xl mx-auto text-lg text-cosmic-300/70 font-display">
+              <p className="max-w-2xl mx-auto text-lg text-[#dfd9ff]/70 font-display">
                 O abordare autentică a astrologiei, bazată pe cunoștințe
                 profunde și dedicare
               </p>
@@ -472,13 +474,13 @@ function App() {
             <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
               {features.map((feature, index) => (
                 <div key={index} className="text-center group">
-                  <div className="flex items-center justify-center w-16 h-16 mx-auto mb-6 transition-all duration-500 bg-linear-to-br rounded-2xl glass-luxury-hover from-cosmic-500/20 to-gold-500/10 text-cosmic-400 group-hover:scale-110 group-hover:from-cosmic-500/30 group-hover:to-gold-500/20">
+                  <div className="flex items-center justify-center w-16 h-16 mx-auto mb-6 transition-all duration-500 bg-linear-to-br rounded-2xl celestial-card from-champagne-500/20 to-champagne-500/10 text-champagne-400 group-hover:scale-110 group-hover:from-champagne-500/25 group-hover:to-champagne-500/15">
                     {feature.icon}
                   </div>
-                  <h3 className="mb-3 text-lg font-semibold text-white transition-colors font-display group-hover:text-gold-300 duration-400">
+                  <h3 className="mb-3 text-lg font-semibold text-white transition-colors font-display group-hover:text-champagne-400 duration-400">
                     {feature.title}
                   </h3>
-                  <p className="text-sm leading-relaxed text-cosmic-300/70">
+                  <p className="text-sm leading-relaxed text-[#dfd9ff]/70">
                     {feature.description}
                   </p>
                 </div>
@@ -506,16 +508,16 @@ function App() {
           <div className="container relative z-10 px-6 mx-auto">
             <div className="max-w-5xl mx-auto">
               <div className="mb-16 text-center">
-                <h2 className="mb-5 text-4xl font-bold text-transparent bg-clip-text bg-linear-to-r from-white font-display md:text-5xl via-cosmic-100 to-cosmic-200">
+                <h2 className="mb-5 text-4xl font-bold text-transparent bg-clip-text bg-linear-to-r from-white font-display md:text-5xl via-champagne-300 to-champagne-500">
                   Contact
                 </h2>
-                <p className="text-lg text-cosmic-300/70">
+                <p className="text-lg text-[#dfd9ff]/70">
                   Ai întrebări sau dorești o consultație? Ia legătura cu mine.
                 </p>
               </div>
 
               <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
-                <div className="p-10 space-y-8 glass-luxury-hover">
+                <div className="p-10 space-y-8 celestial-card">
                   <h3 className="mb-8 text-2xl font-semibold text-white font-display">
                     Date de Contact
                   </h3>
@@ -523,9 +525,9 @@ function App() {
                   <div className="space-y-6">
                     <a
                       href="mailto:contact@astrolumina.ro"
-                      className="flex items-center gap-4 transition-all cursor-pointer duration-400 text-cosmic-200 hover:text-white group"
+                      className="flex items-center gap-4 transition-all cursor-pointer duration-400 text-[#dfd9ff] hover:text-white group"
                     >
-                      <div className="flex items-center justify-center w-12 h-12 transition-all rounded-xl bg-cosmic-500/20 text-cosmic-400 group-hover:scale-110 group-hover:bg-cosmic-500/30 duration-400">
+                      <div className="flex items-center justify-center w-12 h-12 transition-all rounded-xl bg-champagne-500/20 text-champagne-400 group-hover:scale-110 group-hover:bg-champagne-500/30 duration-400">
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
                           className="w-5 h-5"
@@ -542,7 +544,7 @@ function App() {
                         </svg>
                       </div>
                       <div>
-                        <p className="mb-1 text-xs tracking-wider uppercase text-cosmic-400/60">
+                        <p className="mb-1 text-xs tracking-wider uppercase text-champagne-400/60">
                           Email
                         </p>
                         <span className="text-base transition-transform group-hover:translate-x-1 duration-400">
@@ -553,9 +555,9 @@ function App() {
 
                     <a
                       href="tel:+40123456789"
-                      className="flex items-center gap-4 transition-all cursor-pointer duration-400 text-cosmic-200 hover:text-white group"
+                      className="flex items-center gap-4 transition-all cursor-pointer duration-400 text-[#dfd9ff] hover:text-white group"
                     >
-                      <div className="flex items-center justify-center w-12 h-12 transition-all rounded-xl bg-cosmic-500/20 text-cosmic-400 group-hover:scale-110 group-hover:bg-cosmic-500/30 duration-400">
+                      <div className="flex items-center justify-center w-12 h-12 transition-all rounded-xl bg-champagne-500/20 text-champagne-400 group-hover:scale-110 group-hover:bg-champagne-500/30 duration-400">
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
                           className="w-5 h-5"
@@ -572,7 +574,7 @@ function App() {
                         </svg>
                       </div>
                       <div>
-                        <p className="mb-1 text-xs tracking-wider uppercase text-cosmic-400/60">
+                        <p className="mb-1 text-xs tracking-wider uppercase text-champagne-400/60">
                           Telefon
                         </p>
                         <span className="text-base transition-transform group-hover:translate-x-1 duration-400">
@@ -581,8 +583,8 @@ function App() {
                       </div>
                     </a>
 
-                    <div className="flex items-center gap-4 text-cosmic-200">
-                      <div className="flex items-center justify-center w-12 h-12 rounded-xl bg-cosmic-500/20 text-cosmic-400">
+                    <div className="flex items-center gap-4 text-[#dfd9ff]">
+                      <div className="flex items-center justify-center w-12 h-12 rounded-xl bg-champagne-500/20 text-champagne-400">
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
                           className="w-5 h-5"
@@ -599,7 +601,7 @@ function App() {
                         </svg>
                       </div>
                       <div>
-                        <p className="mb-1 text-xs tracking-wider uppercase text-cosmic-400/60">
+                        <p className="mb-1 text-xs tracking-wider uppercase text-champagne-400/60">
                           Program
                         </p>
                         <span className="text-base">
@@ -608,8 +610,8 @@ function App() {
                       </div>
                     </div>
 
-                    <div className="flex items-center gap-4 text-cosmic-200">
-                      <div className="flex items-center justify-center w-12 h-12 rounded-xl bg-cosmic-500/20 text-cosmic-400">
+                    <div className="flex items-center gap-4 text-[#dfd9ff]">
+                      <div className="flex items-center justify-center w-12 h-12 rounded-xl bg-champagne-500/20 text-champagne-400">
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
                           className="w-5 h-5"
@@ -632,7 +634,7 @@ function App() {
                         </svg>
                       </div>
                       <div>
-                        <p className="mb-1 text-xs tracking-wider uppercase text-cosmic-400/60">
+                        <p className="mb-1 text-xs tracking-wider uppercase text-champagne-400/60">
                           Locație
                         </p>
                         <span className="text-base">București, România</span>
@@ -641,11 +643,11 @@ function App() {
                   </div>
                 </div>
 
-                <div className="flex flex-col justify-center p-10 glass-luxury-hover">
+                <div className="flex flex-col justify-center p-10 celestial-card">
                   <h3 className="mb-5 text-2xl font-semibold text-white font-display">
                     Hai să Discutăm
                   </h3>
-                  <p className="mb-8 text-base leading-relaxed text-cosmic-300/70">
+                  <p className="mb-8 text-base leading-relaxed text-[#dfd9ff]/70">
                     Ai întrebări despre serviciile noastre sau dorești să
                     programezi o consultație? Vizitează pagina noastră de
                     contact pentru mai multe detalii și răspunsuri la
@@ -653,7 +655,7 @@ function App() {
                   </p>
                   <Link
                     to="/contact"
-                    className="inline-flex items-center self-start gap-3 px-8 py-4 font-semibold text-white rounded-full bg-linear-to-r luxury-button group from-cosmic-600 via-cosmic-500 to-cosmic-600 hover:from-cosmic-500 hover:to-cosmic-500 shadow-luxury-purple"
+                    className="inline-flex items-center self-start gap-3 px-8 py-4 font-semibold text-white rounded-full bg-linear-to-r group from-champagne-600 via-champagne-500 to-champagne-600 hover:from-champagne-500 hover:to-champagne-500 shadow-glow-gold text-[#070614]"
                   >
                     <span>Vezi Pagina de Contact</span>
                     <ArrowRight className="w-5 h-5 transition-transform duration-400 group-hover:translate-x-1.5" />
@@ -664,6 +666,7 @@ function App() {
           </div>
         </section>
 
+        {/* ═══════ FOOTER ═══════ */}
         <Footer />
 
       </main>
