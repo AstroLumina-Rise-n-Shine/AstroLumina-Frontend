@@ -2,14 +2,14 @@ import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
-import RevolutEmbeddedCheckout from "@/components/RevolutEmbeddedCheckout";
+import DodoCheckout from "@/components/DodoCheckout";
 import { getProduct } from "@/data/products";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 
 interface PaymentStepProps {
-  onComplete: (orderToken: string) => void;
+  onComplete: (paymentId: string) => void;
 }
 
 const paymentSchema = z.object({
@@ -116,11 +116,9 @@ const PaymentStep: React.FC<PaymentStepProps> = ({ onComplete }) => {
 
               <div className="section-label mb-4">Plată securizată</div>
 
-              <RevolutEmbeddedCheckout
-                amount={product.amount}
-                currency={product.currency}
+              <DodoCheckout
+                product="ghid-saturn-in-berbec"
                 customerEmail={customerEmail}
-                orderMetadata={{ product: "ghid-saturn-in-berbec" }}
                 onSuccess={onComplete}
                 onError={handleError}
               />

@@ -14,8 +14,9 @@ const envSchema = z.object({
   // release identifier the CI job uploads source maps under.
   SENTRY_RELEASE: z.string().optional(),
 
-  REVOLUT_PAY_PUBLIC_KEY: z.string().min(1, "REVOLUT_PAY_PUBLIC_KEY is required"),
-  REVOLUT_PAY_MODE: z.enum(["sandbox", "prod"]).default("sandbox"),
+  // Dodo Payments checkout mode — "test" uses test.dodopayments.com sessions,
+  // "live" uses live.dodopayments.com. The API key stays server-side.
+  DODO_PAYMENTS_MODE: z.enum(["test", "live"]).default("test"),
   R2_BASE_URL: z.string().min(1, "R2_BASE_URL is required"),
 
   ASTROLOGY_API_SERVER_DC_PORT: z.coerce
@@ -197,6 +198,5 @@ export const ASTROLOGY_API_URL = env.ASTROLOGY_API_URL;
 export const PAYMENT_API_URL = env.PAYMENT_API_URL;
 export const BOOKING_API_URL = env.BOOKING_API_URL;
 
-export const REVOLUT_PAY_PUBLIC_KEY = env.REVOLUT_PAY_PUBLIC_KEY;
-export const REVOLUT_PAY_MODE = env.REVOLUT_PAY_MODE;
+export const DODO_PAYMENTS_MODE = env.DODO_PAYMENTS_MODE;
 export const R2_BASE_URL = env.R2_BASE_URL;

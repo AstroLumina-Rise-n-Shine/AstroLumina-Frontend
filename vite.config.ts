@@ -11,7 +11,7 @@ const ENV_VARS = [
   "NODE_ENV",
   "FRONTEND_SERVER_PORT",
   "FRONTEND_SENTRY_DSN",
-  "REVOLUT_PAY_PUBLIC_KEY",
+  "DODO_PAYMENTS_MODE",
   "R2_BASE_URL",
   "ASTROLOGY_API_SERVER_DC_PORT",
   "ASTROLOGY_API_SERVER_DC_DNS",
@@ -89,7 +89,7 @@ function envJsPlugin(): Plugin {
   NODE_ENV: "__NODE_ENV__",
   FRONTEND_SERVER_PORT: "__FRONTEND_SERVER_PORT__",
   FRONTEND_SENTRY_DSN: "__FRONTEND_SENTRY_DSN__",
-  REVOLUT_PAY_PUBLIC_KEY: "__REVOLUT_PAY_PUBLIC_KEY__",
+  DODO_PAYMENTS_MODE: "__DODO_PAYMENTS_MODE__",
   R2_BASE_URL: "__R2_BASE_URL__",
   ASTROLOGY_API_SERVER_DC_PORT: "__ASTROLOGY_API_SERVER_DC_PORT__",
   ASTROLOGY_API_SERVER_DC_DNS: "__ASTROLOGY_API_SERVER_DC_DNS__",
@@ -147,8 +147,8 @@ export default defineConfig({
               test: /[\\/]node_modules[\\/]country-state-city[\\/]lib[\\/](state|city)\.js/,
             },
             {
-              name: "revolut",
-              test: /[\\/]node_modules[\\/](@revolut)[\\/]/,
+              name: "dodo",
+              test: /[\\/]node_modules[\\/](dodopayments-checkout)[\\/]/,
             },
             {
               name: "sentry",

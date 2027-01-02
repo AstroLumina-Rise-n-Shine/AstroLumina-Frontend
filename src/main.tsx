@@ -16,7 +16,7 @@ void initSentry(env.FRONTEND_SENTRY_DSN, env.NODE_ENV, env.SENTRY_RELEASE);
 
 // Route-level code splitting: each page becomes a separate chunk,
 // loaded on demand. Without this, all pages + country-state-city +
-// revolut + jspdf ended up in a single ~10MB chunk.
+// dodopayments-checkout + jspdf ended up in a single ~10MB chunk.
 const NotFound = lazy(() => import("@/pages/NotFound"));
 const AboutMe = lazy(() => import("@/pages/AboutMe"));
 const Contact = lazy(() => import("@/pages/Contact"));

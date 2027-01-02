@@ -46,15 +46,13 @@ const ConfirmationStep: React.FC<TwoPersonsConfirmationStepProps> = ({
       const metadata: Record<string, string> = {
         source: "astrolumina-website",
       };
-      if (paymentIntentId.trim() !== "") {
-        metadata.paymentIntentId = paymentIntentId;
-      }
 
       const TwoPersonsBookingResponse =
         await axios.post<TwoPersonsBookingResponse>(
           `${BOOKING_API_URL}/api/bookings`,
           {
             sessionKey: "astrograma-relationala",
+            paymentOrderId: paymentIntentId,
             start: selectedSlot.time,
             attendee: {
               name: firstMemberUserInfo.name,

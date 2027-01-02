@@ -110,7 +110,7 @@ export const useEventSeats = () => {
             eventDate,
             ticketCount,
             holders,
-            paymentIntentId,
+            paymentOrderId: paymentIntentId,
           }),
         },
       );
