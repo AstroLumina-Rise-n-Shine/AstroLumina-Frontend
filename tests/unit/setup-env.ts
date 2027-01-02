@@ -5,8 +5,7 @@ interface DummyEnv {
   NODE_ENV: string;
   FRONTEND_SERVER_PORT: string;
   FRONTEND_SENTRY_DSN: string;
-  REVOLUT_PAY_PUBLIC_KEY: string;
-  REVOLUT_PAY_MODE: string;
+  DODO_PAYMENTS_MODE: string;
   R2_BASE_URL: string;
   ASTROLOGY_API_SERVER_DC_PORT: string;
   ASTROLOGY_API_SERVER_DC_DNS: string;
@@ -33,8 +32,7 @@ const DUMMY_ENV: DummyEnv = {
   NODE_ENV: "development",
   FRONTEND_SERVER_PORT: "80",
   FRONTEND_SENTRY_DSN: "https://abc123@o0.ingest.sentry.io/0",
-  REVOLUT_PAY_PUBLIC_KEY: "pk_test_dummy",
-  REVOLUT_PAY_MODE: "sandbox",
+  DODO_PAYMENTS_MODE: "test",
   R2_BASE_URL: "https://r2.test.local",
   ASTROLOGY_API_SERVER_DC_PORT: "3031",
   ASTROLOGY_API_SERVER_DC_DNS: "dc.test.local",

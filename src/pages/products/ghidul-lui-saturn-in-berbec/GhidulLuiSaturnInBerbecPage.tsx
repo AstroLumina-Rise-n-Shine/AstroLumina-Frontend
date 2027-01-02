@@ -5,15 +5,23 @@ import EmailStep from "./EmailStep";
 
 const GhidulLuiSaturnInBerbecPage = () => {
   const [currentStep, setCurrentStep] = useState(1);
+  const [paymentOrderId, setPaymentOrderId] = useState("");
 
   const handleBack = () => setCurrentStep((prev) => Math.max(1, prev - 1));
 
   const renderStep = () => {
     switch (currentStep) {
       case 1:
-        return <PaymentStep onComplete={() => setCurrentStep(2)} />;
+        return (
+          <PaymentStep
+            onComplete={(paymentId) => {
+              setPaymentOrderId(paymentId);
+              setCurrentStep(2);
+            }}
+          />
+        );
       case 2:
-        return <EmailStep onBack={handleBack} />;
+        return <EmailStep paymentOrderId={paymentOrderId} onBack={handleBack} />;
       default:
         return null;
     }

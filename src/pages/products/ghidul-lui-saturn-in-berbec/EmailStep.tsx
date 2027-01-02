@@ -9,6 +9,7 @@ import { Input } from "@/components/ui/input";
 import { CheckCircle2, Mail } from "lucide-react";
 
 interface EmailStepProps {
+  paymentOrderId: string;
   onBack?: () => void;
 }
 
@@ -18,7 +19,7 @@ const emailSchema = z.object({
 
 type EmailForm = z.infer<typeof emailSchema>;
 
-const EmailStep: React.FC<EmailStepProps> = () => {
+const EmailStep: React.FC<EmailStepProps> = ({ paymentOrderId }) => {
   const navigate = useNavigate();
   const [emailSent, setEmailSent] = useState(false);
   const [isSendingEmail, setIsSendingEmail] = useState(false);
@@ -34,7 +35,7 @@ const EmailStep: React.FC<EmailStepProps> = () => {
     setIsSendingEmail(true);
 
     try {
-      const result = await sendGhidulSaturnEmail(data.email);
+      const result = await sendGhidulSaturnEmail(data.email, paymentOrderId);
       if (result.success) {
         setEmailSent(true);
       } else {

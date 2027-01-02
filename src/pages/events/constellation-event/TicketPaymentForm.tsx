@@ -1,5 +1,5 @@
 import { useState, useRef, useEffect } from "react";
-import RevolutEmbeddedCheckout from "@/components/RevolutEmbeddedCheckout";
+import DodoCheckout from "@/components/DodoCheckout";
 import { getProduct } from "@/data/products";
 import { ConstellationEvent } from "@/data/events";
 
@@ -34,12 +34,11 @@ const TicketPaymentForm: React.FC<TicketPaymentFormProps> = ({
   // Get price per ticket from catalog (7000 cents = €70)
   const product = getProduct("eveniment-constelatii")!;
   const amount = product.amount * ticketCount;
-  const currency = product.currency;
 
-  const handleSuccess = (orderToken: string) => {
-    setPaymentIntentId(orderToken);
+  const handleSuccess = (paymentId: string) => {
+    setPaymentIntentId(paymentId);
     setPaymentComplete(true);
-    onPaymentComplete(orderToken);
+    onPaymentComplete(paymentId);
   };
 
   const handleError = (err: Error) => {
@@ -82,14 +81,10 @@ const TicketPaymentForm: React.FC<TicketPaymentFormProps> = ({
             </p>
           </div>
         ) : (
-          <RevolutEmbeddedCheckout
-            amount={amount}
-            currency={currency}
-            orderMetadata={{
-              sessionType: "eveniment-constelatii",
-              ticketCount: String(ticketCount),
-              eventId,
-            }}
+          <DodoCheckout
+            product="eveniment-constelatii"
+            ticketCount={ticketCount}
+            eventId={eventId}
             onSuccess={handleSuccess}
             onError={handleError}
           />

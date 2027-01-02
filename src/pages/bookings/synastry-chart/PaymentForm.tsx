@@ -1,35 +1,26 @@
 import React, { useState } from "react";
-import RevolutEmbeddedCheckout from "@/components/RevolutEmbeddedCheckout";
-import { getProduct } from "@/data/products";
-import { AvailableSlot, PaymentFormProps } from "@/types";
+import DodoCheckout from "@/components/DodoCheckout";
+import { PaymentFormProps } from "@/types";
 
 const CheckoutForm: React.FC<{
   setIsComplete: React.Dispatch<React.SetStateAction<boolean>>;
   setPaymentError: React.Dispatch<React.SetStateAction<string>>;
-  selectedSlot: AvailableSlot;
   setPaymentIntentId: React.Dispatch<React.SetStateAction<string>>;
   onPaymentSuccess?: (paymentIntentId: string) => void;
-}> = ({ setIsComplete, setPaymentError, selectedSlot, setPaymentIntentId, onPaymentSuccess }) => {
-  const handleComplete = (orderToken: string) => {
-    setPaymentIntentId(orderToken);
+}> = ({ setIsComplete, setPaymentError, setPaymentIntentId, onPaymentSuccess }) => {
+  const handleComplete = (paymentId: string) => {
+    setPaymentIntentId(paymentId);
     setIsComplete(true);
-    onPaymentSuccess?.(orderToken);
+    onPaymentSuccess?.(paymentId);
   };
 
   const handleError = (err: Error) => {
     setPaymentError(err.message || "Plata a eșuat. Te rugăm să încerci din nou.");
   };
 
-  const product = getProduct("astrograma-relationala")!;
-
   return (
-    <RevolutEmbeddedCheckout
-      amount={product.amount}
-      currency={product.currency}
-      orderMetadata={{
-        sessionType: "astrograma-relationala",
-        slot: selectedSlot.time,
-      }}
+    <DodoCheckout
+      product="astrograma-relationala"
       onSuccess={handleComplete}
       onError={handleError}
     />
@@ -98,7 +89,6 @@ const PaymentForm: React.FC<PaymentFormProps> = ({
           <CheckoutForm
             setIsComplete={setIsComplete}
             setPaymentError={setPaymentError}
-            selectedSlot={selectedSlot}
             setPaymentIntentId={setPaymentIntentId}
             onPaymentSuccess={onPaymentSuccess}
           />
